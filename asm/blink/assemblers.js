@@ -1,8 +1,8 @@
 
-const fasm_1_73_32 = "./blink/assets/assemblers/fasm.1.73.32.elf";
-const gnu_as_2_43_50 = "./blink/assets/assemblers/gnu-as.2.43.50.elf";
-const gnu_ld_2_43_50 = "./blink/assets/assemblers/gnu-ld.2.43.50.elf";
-const nasm_3_00 = "./blink/assets/assemblers/nasm.3.00.elf";
+const fasm_1_73_32 = "../asm/blink/assets/assemblers/fasm.1.73.32.elf";
+const gnu_as_2_43_50 = "../asm/blink/assets/assemblers/gnu-as.2.43.50.elf";
+const gnu_ld_2_43_50 = "../asm/blink/assets/assemblers/gnu-ld.2.43.50.elf";
+const nasm_3_00 = "../asm/blink/assets/assemblers/nasm.3.00.elf";
 /**
  * All the assemblers that can be selected from the UI,
  *
