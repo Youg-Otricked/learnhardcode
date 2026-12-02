@@ -1,0 +1,13 @@
+{
+    "title": "Functions [Quiz]",
+    "description": "Quiz Time! (#3)\n\nWrite the function below.\n\n`clamp` takes three integers:\n    value\n    minimum\n    maximum\nIt should return:\n- `minimum` if value is less than minimum\n- `maximum` if value is greater than maximum\n- `value` otherwise\nUse early returns.\n\nExamples:\n\nclamp(5, 0, 10)   -> 5\nclamp(-3, 0, 10)  -> 0\nclamp(20, 0, 10)  -> 10\n\nTests:\n- parameters\n- return values\n- if statements\n- early returns",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// TODO: Write clamp.\n\n// Don't touch below this line.\nint main() {\n    IO::qout(\"%i, %i, %i, %i, %i\",\n        clamp(5, 0, 10),\n        clamp(-3, 0, 10),\n        clamp(20, 0, 10),\n        clamp(0, 0, 10),\n        clamp(10, 0, 10)\n    );\n\n    return 0;\n}\n",
+    "expectedOutput": "5, 0, 10, 0, 10",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson36.json",
+    "previous": "lesson35.json",
+    "nextLesson": "lesson37.json"
+}

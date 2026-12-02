@@ -1,0 +1,13 @@
+{
+    "title": "Bitwise [Logic]",
+    "description": "You can use different numeric types for assignments.\n0b prefix = binary\nint x = 0b101;\n0x prefix = hex\nint x = 0xDEADBEEF;\n0o prefix = octal\nint o = 0o767;\nBitwise logic operators directly on bits.\n\nThe bitwise logic operators are as follows:\n\n|: Bitwise OR:\n    OR's every bit\n    0110 | 1000 = 1110;\n&: Bitwise AND:\n    AND's every bit\n    0110 & 1000 = 0000;\n    0101 & 1011 = 0001;\n$: Bitwise XOR:\n    XOR's every bit\n    0110 $ 1000 = 1110;\n    0101 $ 1011 = 1110;\n~: Bitwise NOT:\n    NOT's every bit\n    ~1010 = 0101",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    IO::qout(\"No challenge, just read the lesson text\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson54.json",
+    "previous": "lesson53.json",
+    "nextLesson": "lesson55.json"
+}

@@ -1,13 +1,13 @@
 {
-    "id": "lesson13.json",
-    "title": "Control Flow [else if]",
-    "description": "## else if\nWhat if you have more than two options? Chain conditions with `else if`:\n\n```qc\nint x = 15;\nif (x > 20) {\n    IO::qout(\"High\");\n} else if (x > 10) {\n    IO::qout(\"Medium\");\n} else {\n    IO::qout(\"Low\");\n}\n// prints: Medium\n```\n\nConditions are checked top to bottom. The first one that's true runs, the rest are skipped. `else` at the end catches everything else.\n\nYou can chain as many `else if` blocks as you want.\n\n\n---\n## Assignment:\nBLINK rates memory coherence to decide if it should crash your program or not. Given `coherence`:\n- Above 90 -> print `Excellent`\n- Above 60 -> print `Stable`\n- Above 30 -> print `Degraded`\n- Otherwise -> print `Decoherent`",
-    "starterCode": "int main() {\n    int coherence = 45;\n    // Write your if/else if/else here\n    return 0;\n}",
-    "expectedOutput": "Degraded",
-    "nextLesson": "lesson14.json",
-    "previous": "lesson12.json",
-    "showButtons": false,
+    "title": "Basics [Printing]",
+    "description": "qout can print variables using format specifiers, which tells C^4 which type to format the data as.\n\n%i/%d = int\n%f = double\n%f = float\n%c = char\n%s = char*\n\nThe variable is passed after the format string.\nFor example:\nint x = 42;\nIO::qout(\"%i\", x);\nTODO: Fix the format specifiers so each\nvariable is printed correctly.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n\n    int number = 42;\n    double decimal = 3.14159265358;\n    float smallDecimal = 1.234567f;\n    char character = '@';\n    char* text = \"Hello, World!\";\n    IO::qout(\"%f\\n\", number);\n    IO::qout(\"%i\\n\", decimal);\n    IO::qout(\"%d\\n\", smallDecimal);\n    IO::qout(\"%s\\n\", character);\n    IO::qout(\"%c\\n\", text);\n    return 0;\n}\n",
+    "expectedOutput": "42\n3.141593\n1.234567\n@\nHello, World!",
+    "hint": "",
     "mode": "editor",
     "difficulty": "beginner",
-    "xp": "15"
+    "xp": "10",
+    "id": "lesson13.json",
+    "previous": "lesson12.json",
+    "nextLesson": "lesson14.json"
 }

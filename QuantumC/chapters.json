@@ -2,33 +2,281 @@
   "chapters": [
     {
       "number": 1,
-      "name": "Start of Course",
+      "name": "Intro",
       "firstLesson": "lesson1.json",
-      "lessons": ["lesson1.json","lesson2.json","lesson3.json","lesson4.json"]
+      "lessons": [
+        "lesson1.json",
+        "lesson2.json",
+        "lesson3.json"
+      ]
     },
     {
       "number": 2,
-      "name": "Variables & Operators",
-      "firstLesson": "lesson5.json",
-      "lessons": ["lesson5.json","lesson6.json","lesson7.json","lesson8.json","lesson9.json","lesson10.json","lesson11.json"]
+      "name": "Basics",
+      "firstLesson": "lesson4.json",
+      "lessons": [
+        "lesson4.json",
+        "lesson5.json",
+        "lesson6.json",
+        "lesson7.json",
+        "lesson8.json",
+        "lesson9.json",
+        "lesson10.json",
+        "lesson11.json",
+        "lesson12.json",
+        "lesson13.json",
+        "lesson14.json"
+      ]
     },
     {
       "number": 3,
-      "name": "Control flow",
-      "firstLesson": "lesson11.json",
-      "lessons": ["lesson11.json","lesson12.json","lesson13.json","lesson14.json","lesson15.json"]
+      "name": "If",
+      "firstLesson": "lesson15.json",
+      "lessons": [
+        "lesson15.json",
+        "lesson16.json",
+        "lesson17.json",
+        "lesson18.json",
+        "lesson19.json",
+        "lesson20.json",
+        "lesson21.json"
+      ]
     },
     {
       "number": 4,
       "name": "Loops",
-      "firstLesson": "lesson16.json",
-      "lessons": ["lesson16.json","lesson17.json","lesson18.json"]
+      "firstLesson": "lesson22.json",
+      "lessons": [
+        "lesson22.json",
+        "lesson23.json",
+        "lesson24.json",
+        "lesson25.json",
+        "lesson26.json",
+        "lesson27.json",
+        "lesson28.json"
+      ]
     },
     {
       "number": 5,
+      "name": "Switch",
+      "firstLesson": "lesson29.json",
+      "lessons": [
+        "lesson29.json",
+        "lesson30.json"
+      ]
+    },
+    {
+      "number": 6,
       "name": "Functions",
-      "firstLesson": "lesson19.json",
-      "lessons": ["lesson19.json"]
+      "firstLesson": "lesson31.json",
+      "lessons": [
+        "lesson31.json",
+        "lesson32.json",
+        "lesson33.json",
+        "lesson34.json",
+        "lesson35.json",
+        "lesson36.json"
+      ]
+    },
+    {
+      "number": 7,
+      "name": "Qbools",
+      "firstLesson": "lesson37.json",
+      "lessons": [
+        "lesson37.json",
+        "lesson38.json",
+        "lesson39.json"
+      ]
+    },
+    {
+      "number": 8,
+      "name": "Intrinsics",
+      "firstLesson": "lesson40.json",
+      "lessons": [
+        "lesson40.json"
+      ]
+    },
+    {
+      "number": 9,
+      "name": "Structs",
+      "firstLesson": "lesson41.json",
+      "lessons": [
+        "lesson41.json",
+        "lesson42.json",
+        "lesson43.json",
+        "lesson44.json",
+        "lesson45.json"
+      ]
+    },
+    {
+      "number": 10,
+      "name": "Manmemman",
+      "firstLesson": "lesson46.json",
+      "lessons": [
+        "lesson46.json",
+        "lesson47.json",
+        "lesson48.json",
+        "lesson49.json",
+        "lesson50.json",
+        "lesson51.json",
+        "lesson52.json",
+        "lesson53.json"
+      ]
+    },
+    {
+      "number": 11,
+      "name": "Bitwise",
+      "firstLesson": "lesson54.json",
+      "lessons": [
+        "lesson54.json",
+        "lesson55.json"
+      ]
+    },
+    {
+      "number": 12,
+      "name": "Enums",
+      "firstLesson": "lesson56.json",
+      "lessons": [
+        "lesson56.json"
+      ]
+    },
+    {
+      "number": 13,
+      "name": "Type Collections",
+      "firstLesson": "lesson57.json",
+      "lessons": [
+        "lesson57.json",
+        "lesson58.json",
+        "lesson59.json",
+        "lesson60.json"
+      ]
+    },
+    {
+      "number": 14,
+      "name": "Defer",
+      "firstLesson": "lesson61.json",
+      "lessons": [
+        "lesson61.json",
+        "lesson62.json"
+      ]
+    },
+    {
+      "number": 15,
+      "name": "Variadics",
+      "firstLesson": "lesson63.json",
+      "lessons": [
+        "lesson63.json"
+      ]
+    },
+    {
+      "number": 16,
+      "name": "Inline Asm",
+      "firstLesson": "lesson64.json",
+      "lessons": [
+        "lesson64.json"
+      ]
+    },
+    {
+      "number": 17,
+      "name": "Classes",
+      "firstLesson": "lesson65.json",
+      "lessons": [
+        "lesson65.json",
+        "lesson66.json",
+        "lesson67.json",
+        "lesson68.json",
+        "lesson69.json",
+        "lesson70.json",
+        "lesson71.json",
+        "lesson72.json",
+        "lesson73.json",
+        "lesson74.json"
+      ]
+    },
+    {
+      "number": 18,
+      "name": "Generics",
+      "firstLesson": "lesson75.json",
+      "lessons": [
+        "lesson75.json"
+      ]
+    },
+    {
+      "number": 19,
+      "name": "Namespaces",
+      "firstLesson": "lesson76.json",
+      "lessons": [
+        "lesson76.json"
+      ]
+    },
+    {
+      "number": 20,
+      "name": "Include",
+      "firstLesson": "lesson77.json",
+      "lessons": [
+        "lesson77.json"
+      ]
+    },
+    {
+      "number": 21,
+      "name": "Cinterop",
+      "firstLesson": "lesson78.json",
+      "lessons": [
+        "lesson78.json"
+      ]
+    },
+    {
+      "number": 22,
+      "name": "Try Catch",
+      "firstLesson": "lesson79.json",
+      "lessons": [
+        "lesson79.json",
+        "lesson80.json"
+      ]
+    },
+    {
+      "number": 23,
+      "name": "Tooling",
+      "firstLesson": "lesson81.json",
+      "lessons": [
+        "lesson81.json",
+        "lesson82.json",
+        "lesson83.json",
+        "lesson84.json"
+      ]
+    },
+    {
+      "number": 24,
+      "name": "Iterators",
+      "firstLesson": "lesson85.json",
+      "lessons": [
+        "lesson85.json"
+      ]
+    },
+    {
+      "number": 25,
+      "name": "Concepts",
+      "firstLesson": "lesson86.json",
+      "lessons": [
+        "lesson86.json"
+      ]
+    },
+    {
+      "number": 26,
+      "name": "Modifiers",
+      "firstLesson": "lesson87.json",
+      "lessons": [
+        "lesson87.json"
+      ]
+    },
+    {
+      "number": 27,
+      "name": "Lambdas",
+      "firstLesson": "lesson88.json",
+      "lessons": [
+        "lesson88.json",
+        "lesson89.json"
+      ]
     }
   ]
 }

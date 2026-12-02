@@ -1,0 +1,13 @@
+{
+    "title": "Classes [Static]",
+    "description": "Static is very simple. Static is basically a property/method that belongs to the class instead of a instance.\nYou access static fields with the :: (scope) operator. Static methods do not have access to this, because there is no instance.\n\nclass Counter {\n    static int count = 0; // initializers are allowed on statics\n    static void increase() {\n        Counter::count++;\n    }\n    void multiply() {\n        Counter::count *= 2;\n    }\n    Counter() {\n        Counter::count++;\n}\nint main() {\n    Counter::increase();\n    return 0;\n}",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    IO::qout(\"No challenge for this lesson. Just read the text\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson69.json",
+    "previous": "lesson68.json",
+    "nextLesson": "lesson70.json"
+}

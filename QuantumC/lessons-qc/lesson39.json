@@ -1,0 +1,13 @@
+{
+    "title": "Qbools [Qswitch]",
+    "description": "What if we want to do somthing other than multi-branch? Like check for both SPECIFICALLY?\nThat's what qswitch is for.\n\nqswitch (myqbool) {\n    case t: // runs on qtrue\n        ...\n        break;\n    case f: // runs on qfalse\n        ...\n        break;\n    case n: // runs on none\n        ...\n        break;\n    case b: // runs on both\n        ...\n        break;\n}\n\nDefault does not exist, because there are only 4 combinations.\nTODO: Write a function called `run` that takes a qbool.\n- If it is qtrue, print \"Running once\"\n- If it is qfalse, print \"Not running\"\n- If it is both, print \"Running twice\"\n- If it is none, print \"Cannot determine\"\n\nAll outputs should end in \\n (newline)\nUse qswitch.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// Don't touch below this line.\nint main() {\n    run(qtrue);\n    run(qfalse);\n    run(both);\n    run(none);\n    return 0;\n}\n",
+    "expectedOutput": "Running once\nNot running\nRunning twice\nCannot determine",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson39.json",
+    "previous": "lesson38.json",
+    "nextLesson": "lesson40.json"
+}

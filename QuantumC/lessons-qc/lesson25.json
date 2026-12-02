@@ -1,0 +1,13 @@
+{
+    "title": "Loops [Continue]",
+    "description": "Ok, so we have this fancy break stuff. What if i don't want to exit my loop, and just want to skip this iteration?\n\nDon't worry, we got you.\n\ncontinue does exactly that.\n```\nfor (int i = 0; i < 10; i++) {\n    if (i == 0) {\n        continue;\n    }\n    IO::qout(\"%i\", i);\n}\n// 2 3 4 5 6 7 8 9\n```",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n\n    // TODO: if i is divisible by 5, skip the iteration.\n    for (int i = 0; i < 10; i++) {\n        IO::qout(\"%i \", i);\n    }\n    return 0;\n}\n",
+    "expectedOutput": "1 2 3 4 6 7 8 9",
+    "hint": "Remember: The modulus (%) operator gives the remainder of a division. Now how is that usefull for finding if somthing is divisible?",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson25.json",
+    "previous": "lesson24.json",
+    "nextLesson": "lesson26.json"
+}

@@ -1,0 +1,13 @@
+{
+    "title": "Tooling [Package Structure]",
+    "description": "Really, there are 3 ways to structure packages.\n\n1. Many many files that each have one namespace and add sub namespaces, e.g.\n```\n======file.a.qc======\nnamespace myFile {\n    namespace Types {\n        ...\n    }\n}\n======file.b.qc======\nnamespace myFile {\n    namespace Values {\n        ...\n    }\n}\n=====================\n```\nThen you include specific subnamespaces from specific files.\n\n2. One massive monolithic file with one big namespace and many sub namespaces\n```\n======lib.qc======\nnamespace myLib {\n    namespace Core {\n        ...\n    }\n    namespace Sub {\n        ...\n    }\n    ...\n}\n=================\n```\nThen you include specific subnamespaces from this one file.\n\n3. Many small files with various namespaces (structure of standard library)\n```\n======lib.core.qc======\nnamespace Core {\n    ...\n}\n======lib.bonus.qc====\nnamespace Bonus {\n    ...\n}\n======================\n```\nThen you include various things from the different files.\n\nPersonally, I like the first 2 styles, and sometims when making the #1 approach, you make a core.qc file or something that includes all the most basic core parts so\nyou can just include core.qc as a dummy file and get includes as a sideeffect.\n\nTo install packages with qcm, you either use\n\nqcm add <package name>\n\nif it is a registry package, and that will auto-alias it to the package name in the registry, then in includes instead of ./dependencies/packagename/... you can just use\npackagename/...\n\notherwise:\n\nqcm add <alias> <url to a .tar.gz>\n\nand you can still use\nalias/...",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    IO::qout(\"No challenge for this lesson. Just read\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson84.json",
+    "previous": "lesson83.json",
+    "nextLesson": "lesson85.json"
+}

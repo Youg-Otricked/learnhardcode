@@ -1,0 +1,13 @@
+{
+    "title": "Bitwise [Shifts]",
+    "description": "Shifts directly move around bits on numbers.\n\nShifts precedancy sits between multiplication & division and plus & minus\n\n<<:\n    Left shift. Directly shifts the bits of a number left <right operand> times.\n    Signed:\n    1001 << 0001 = 0010\n    -7       1      2\n    0111 << 0010 = 1100\n    7       2      -4\n    Unsigned:\n    0101 << 0001 = 1010\n    5       1      10\n\n    Left shift in normal math is just\n    left * 2 ^ right\n|>:\n    Arithmetic right shift. Shifts bits of a number right <right operand> times, while preserving the sign bit to keep numbers negative\n    Signed:\n    1001 |> 0001 = 1100\n    -7      1      -4\n    0110 |> 0010 = 0001\n    6       2      1\n    Unsigned:\n    1101 |> 0001 = 1110\n    13      1      14\n    This is not good behavior for right shift on unsigned numbers, which is why we have logical right shift. (most of the time)\n    \n    In normal math:\n    left / 2 ^ right\n:>:\n    Logical right shift. Directly shifts numbers right <right operand> times\n    Signed:\n    1001 :> 0001 = 0100\n    -7      1      4\n    0110 :> 0010 = 0001\n    6       2      1\n    Unsigned:\n    1101 :> 0001 = 0110\n    13      1      6\n    This behavior is ideal for unsigned numbers but not for signed. (most of the time)\n\n    In normal math:\n    floor(left/2^right)\n<<<:\n    Left rotation. Like left shift, but bits that fall off wrap around.\n    Signed:\n    1001 <<< 0001 = 0011\n    -7       1      4\n    0110 <<< 0010 = 1001\n    6        2      -7\n    Unsigned:\n    1101 <<< 0001 = 1011\n    13       1      11\n    \n    In normal math:\n    With b as the system bitwidth\n    ((x * 2^(n mod b)) mod (2^b)) + floor(x / (2^(b - (n mod b))))\n|>>:\n    Right rotation. Like logical right shift, but bits that fall off wrap around.\n    Signed:\n    1001 |>> 0001 = 1100\n    -7       1      -4\n    0110 |>> 0010 = 1001\n    6        2      -7\n    Unsigned:\n    1101 |>> 0001 = 1110\n    13       1      14\n\n    In normal math:\n    With b as the system bitwidth\n    floor(x / (2^(n mod b))) + ((x * 2^(b - (n mod b))) mod (2^b)",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    IO::qout(\"No challenge, just read the lesson text\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson55.json",
+    "previous": "lesson54.json",
+    "nextLesson": "lesson56.json"
+}

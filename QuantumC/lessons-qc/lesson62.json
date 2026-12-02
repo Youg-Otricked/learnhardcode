@@ -1,0 +1,13 @@
+{
+    "title": "Defer [Defer]",
+    "description": "You can imagine how horrid it would be to constantly manage things like close.\nImagine we open 4 files. Now before every error case and return, we must manually run `close(myFile);\n\nDefer does this for us.\n\nCode in a defer statement runs when its enclosing scope is exited. You can either defer a full code block or a single line.\nMultiple defer statements run in reverse order of declaration.\n\nint x = 12;\n{\n    defer x = 0;\n    x = 21;\n    // compile injects x = 0 here\n} // x is 0\n{\n    defer {\n        IO::qout(\"%i\", x);\n        int y = x + 2;\n        IO::qout(\"%i\", y);\n    }\n    x = 2;\n} // prints 24\n\nNow instead you can just \n\ndefer `close(file);",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    // TODO: Open the file again, this time for appending, defer its closure, then write \"\\nDone!\" to the file.\n\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson62.json",
+    "previous": "lesson61.json",
+    "nextLesson": "lesson63.json"
+}

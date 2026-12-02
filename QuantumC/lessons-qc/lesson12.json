@@ -1,13 +1,13 @@
 {
-    "id": "lesson12.json",
-    "title": "Control Flow [if/else]",
-    "description": "## if/else\nSometimes you need your code to make decisions. `if` checks a condition - if it's true, the code inside runs. If it's false, the `else` block runs instead.\n\n```qc\nint x = 10;\nif (x > 5) {\n    IO::qout(\"Big\");\n} else {\n    IO::qout(\"Small\");\n}\n// prints: Big\n```\n\n### How it works:\n- `if` evaluates the condition inside `()`\n- If true, runs the first `{}` block\n- If false, runs the `else {}` block\n- `else` is optional - you can use `if` alone\n\n```qc\nint x = 10;\nif (x > 100) {\n    IO::qout(\"This never runs\");\n}\nIO::qout(\"This always runs\");\n```\n\n\n---\n## Assignment:\nBLINKs processor has a stability rating. If `stability` is greater than 75, print `Stable`. Otherwise print `Unstable`.",
-    "starterCode": "int main() {\n    int stability = 82;\n    // Write your if/else here\n    return 0;\n}",
-    "expectedOutput": "Stable",
-    "nextLesson": "lesson13.json",
-    "previous": "lesson11.json",
-    "showButtons": false,
+    "title": "Basics [Combined]",
+    "description": "BONUS!\nVariables can have modifiers.\n1. const\n\nconst int x = 1;\n\nConstants cannot be reassigned.\n\n2. long\n\nlong int z = 1234567890;\n\nLong int is 32 bits (2^32 times) larger than the size of a int. Long int maximum is 9,223,372,036,854,775,807 instead of 2 billion\n\n3. short\n\nshort int x = 32767;\n\nShort int is half the size of a normal int. Max is 32767\n\nYou can combine an arithmetic operator with =\nto modify a variable using its current value.\n\nx += 2;\nis equivalent to:\nx = x + 2;\n\nThe same works with:\n-=\n*=\n/=\n%=\n\nTODO: Fix the operators below.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n\n    int x = 10;\n    x =+ 5;\n    x =- 3;\n    x =* 2;\n    x =/ 4;\n    x % 3;\n    IO::qout(\"%i\\n\", x);\n    return 0;\n}\n",
+    "expectedOutput": "0",
+    "hint": "The = goes after the operator, not before (+=, not =+), and what is missing from the final one? (the %)",
     "mode": "editor",
     "difficulty": "beginner",
-    "xp": "15"
+    "xp": "10",
+    "id": "lesson12.json",
+    "previous": "lesson11.json",
+    "nextLesson": "lesson13.json"
 }

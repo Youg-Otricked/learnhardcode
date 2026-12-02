@@ -163,10 +163,7 @@ window.copytext = function(elementId) {
     });
 };
 function submitCheck() {
-    if (
-        !currentLesson ||
-        (!currentLesson.expectedOutput && !mustContain && mode == "editor")
-    ) {
+    if (!currentLesson) {
         outEl.textContent += "\nNo expectedOutput defined for this lesson.\n";
         return;
     }
@@ -219,6 +216,8 @@ function submitCheck() {
             } else {
                 passed = actual.includes(mustContain);
             }
+        } else if (currentLesson.expectedOutput == "" && outEl.className != "error") {
+            passed = true;
         } else {
             passed = actual === expected;
         }

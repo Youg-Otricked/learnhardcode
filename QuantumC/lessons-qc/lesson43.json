@@ -1,0 +1,13 @@
+{
+    "title": "Structs [Access]",
+    "description": "Struct fields can be accessed using the `.` operator.\nFor example:\n\nstruct Point {\n    int x;\n    int y;\n}\nPoint p = {10, 20};\n\nYou can read a field:\n\nIO::qout(\"%i\", p.x);\n\nYou can also change a field:\n\np.x = 50;\n\nNow `p.x` is 50, while `p.y` is still 20.\nThe `.` operator works like this:\n\nstruct_variable.field\n\nFor example:\n\nPoint p = {10, 20};\np.x // 10\np.y // 20\np.x = 100;\np.x // 100\n\nYou can also use fields in expressions:\n\nint sum = p.x + p.y;\n\nTo access nested properties, you can just chain .'s\n\nx.y.z\n\nTODO: Create a struct called `Player` with a integer health, and a integer score\n\nCreate a Player with 100 health and 25 score.\nThen:\n1. Print the player's health.\n2. Print the player's score.\n3. Set the player's health to 75.\n4. Add 50 to the player's score.\n5. Print the new health and score.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// TODO: Define Player\n\n// Don't touch below this line.\nint main() {\n    // TODO: Create a player.\n\n    // TODO: Print the initial values.\n    \n    // TODO: Modify the fields.\n\n    // TODO: Print the new values.\n    return 0;\n}\n",
+    "expectedOutput": "100\n25\n75\n75",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson43.json",
+    "previous": "lesson42.json",
+    "nextLesson": "lesson44.json"
+}

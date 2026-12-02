@@ -1,0 +1,13 @@
+{
+    "title": "Manmemman [Memory]",
+    "description": "All programs use memory. It's that stuff AI shot the price up of by... like 400%. But there are 2 different places in memory. The stack, and the heap.\nThe Stack:\n\nThe stack is automatically managed. This is why your variables go out of scope after the end of the function or if blocks.\nThe stack is a series of \"frames\", which are pushed and poped off of the stack and in and out of memory.\n\nint main() { // New frame (push)\n    int x = 0; // Adds x to this frame\n    if (...) { // New frame (push)\n        int y = 0; // Adds y to this frame\n    } // Deletes top frame (pops), which has y\n    ...\n} // Deletes top frame (pops), which has x\n\nThis is a problem for a reason explained later.\n\nThe Heap:\n\nThe heap is manually managed. You allocate and deallocate memory on the heap, and it stays alive even past a function frame. \nHowever, this means you can create \"memory leaks\" by allocating heap memory and never freeing it. If the variable storing where the heap memory is stored is lost, \nthen the memory cannot be freed, meaning the program is unable to use it and it is stuck in the computer limbo.\n\nMemory is stored as a list of \"addresses\". Think of addresses like your address, and think of the program like a delivery man.\nThe program uses addresses to find where data is stored in memory just like how a delivery man looks at your address to deliver packages.\n\nBonus!\nYou can push a new scope (creating a new stack frame) by wrapping code in braces.\n\n{\n    int x = 0;\n}",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    IO::qout(\"No challenge for this lesson. Just read the lesson\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson46.json",
+    "previous": "lesson45.json",
+    "nextLesson": "lesson47.json"
+}

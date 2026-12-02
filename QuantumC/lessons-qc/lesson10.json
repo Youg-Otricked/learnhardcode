@@ -1,13 +1,13 @@
 {
-    "id": "lesson10.json",
-    "title": "Operators [Comparison & Logic]",
-    "description": "## Comparison Operators\n- `==` equal\n- `!=` not equal\n- `>`, `<`, `>=`, `<=`\n\n## Logic Operators\n- `&&` AND\n- `||` OR\n- `!` NOT\n\n```qc\nint x = 10;\nIO::qout(\"%t\", x > 5 && x < 20);  // true\nIO::qout(\"%t\", !(x > 100));        // true\n```\n\n\n---\n## Assignment:\nBLINK monitors memory stability. Print whether:\n1. `stability` is greater than 50 AND `temperature` is less than 100\n2. `stability` is less than 20 OR `temperature` is greater than 200\n3. `error_rate` is NOT equal to 0",
-    "starterCode": "int main() {\n    int stability = 82;\n    int temperature = 45;\n    int error_rate = 3;\n    // Print the three checks\n    return 0;\n}",
-    "expectedOutput": "true\nfalse\ntrue",
-    "nextLesson": "lesson11.json",
-    "previous": "lesson9.json",
-    "showButtons": false,
+    "title": "Basics [Negative]",
+    "description": "Numbers can be negative.\nTODO: Fix x so that the output is -10.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n\n    int x = 10;\n    IO::qout(\"%i\\n\", x);\n    return 0;\n}\n",
+    "expectedOutput": "-10",
+    "hint": "Put a - before the number.",
     "mode": "editor",
     "difficulty": "beginner",
-    "xp": "15"
+    "xp": "10",
+    "id": "lesson10.json",
+    "previous": "lesson9.json",
+    "nextLesson": "lesson11.json"
 }

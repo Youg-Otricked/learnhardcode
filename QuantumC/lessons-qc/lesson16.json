@@ -1,13 +1,13 @@
 {
-    "id": "lesson16.json",
-    "title": "Loops [while]",
-    "description": "## while loop\nA `while` loop repeats code as long as its condition is true:\n\n```qc\nint i = 0;\nwhile (i < 3) {\n    IO::qout(\"%i\", i);\n    i++;\n}\n// 0\n// 1\n// 2\n```\n\n### How it works:\n1. Check the condition (`i < 3`)\n2. If true, run the code inside `{}`\n3. Go back to step 1\n4. If false, skip the loop and continue\n\n**Without `i++`, the loop runs forever!**\n\n\n---\n## Assignment:\nBLINKs processor runs calibration cycles. Starting with `cycle` at 1, print `Calibrating cycle X` while cycle is less than or equal to 4. Increment each time.",
-    "starterCode": "int main() {\n    int cycle = 1;\n    // Write your while loop here\n    return 0;\n}",
-    "expectedOutput": "Calibrating cycle 1\nCalibrating cycle 2\nCalibrating cycle 3\nCalibrating cycle 4",
-    "nextLesson": "lesson18.json",
-    "previous": "lesson16.json",
-    "showButtons": false,
+    "title": "If [Bool Logic]",
+    "description": "booleans have special operators.\n\n&& - AND: true if both sides are true\n|| - OR: true if any side is true\n^ - XOR: true if one but not both sides are true\n! - true if input is false.\n\nunary operations (!, -) have higher precedancy than all other operators.\nand has higher precedancy than or or xor, and or and xor have the same precedancy.\n\nx && y || z ^ c = (x && y) || z ^ c\n\nother datatypes will be converted to \"truthiness\" if used as a boolen\n\nTruthiness is:\n- int: not 0\n- float: not 0\n- double: not 0\n- char: not 0 (chars are actually 8-bit (0-255) ints)\n- char*: not \"\"\n- bool: the value\n\nTODO: make the printed value true if (x and y) or (x xor z) is true.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n\n    bool x = true;\n    bool y = false;\n    bool z = true;\n    // Don't touch above this line\n    IO::qout(\"%t\", /* put your condition here! */);\n    return 0;\n}\n",
+    "expectedOutput": "false",
+    "hint": "",
     "mode": "editor",
     "difficulty": "beginner",
-    "xp": "15"
+    "xp": "10",
+    "id": "lesson16.json",
+    "previous": "lesson15.json",
+    "nextLesson": "lesson17.json"
 }

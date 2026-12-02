@@ -1,0 +1,13 @@
+{
+    "title": "Functions [Multi Return]",
+    "description": "A function can return multiple values.\nFor example, a function can calculate both the addition and subtraction of two numbers at once:\n\nint calculate(int a, int b) {\n    return a + b, a - b;\n}\n\nThe caller receives both returned values (but they must be assigned to variables before use).\n\nint x, int y = calculate(2, 3);\n\nTODO: Write a function called `minMax` which takes two integers.\nreturns the smaller value first and the larger value second.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// Don't touch below this line.\nint main() {\n    int min, int max = minMax(12, 7);\n    IO::qout(\"%i, %i\", min, max);\n    return 0;\n}\n",
+    "expectedOutput": "7, 12",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson34.json",
+    "previous": "lesson33.json",
+    "nextLesson": "lesson35.json"
+}

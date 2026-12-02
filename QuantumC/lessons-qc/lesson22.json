@@ -1,0 +1,13 @@
+{
+    "title": "Loops [While]",
+    "description": "But what if we want somthing to run multiple times? Do we just need to do\n```\nint x = 100;\nif (x > 1) {\n    x -= 1;\n}\nIO::qout(\"%i\", x);\nif (x > 100) {\n    x -= 1;\n}\nIO::qout(\"%i\", x);\nif (...\n...\n```\nNo. Obviously. That's why loops exist.\n\nThe most simple form of loop is the `while` loop. \n```\nwhile (condition) {\n    code\n}\n```\nThe code runs while the condition is true.\ne.g.\n```\nint x = 0;\nwhile (x < 10) {\n    x += 1;\n    IO::qout(\"%i\", x);\n}\n```",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n\n    int x = 12;\n    // TODO: Write a loop that prints x then subtracts one from it until x becomes less than -5.\n    // Note: You can subtract one/add one to a variable with the `++`/`--` operator.\n    // x++; = x += 1;\n\n    return 0;\n}\n",
+    "expectedOutput": "1211109876543210-1-2-3-4-5",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson22.json",
+    "previous": "lesson21.json",
+    "nextLesson": "lesson23.json"
+}

@@ -1,0 +1,13 @@
+{
+    "title": "Loops [For]",
+    "description": "You learned about ++/-- last lesson. The intresting thing is they have different meanings depending on its position.\nPostfix: After the variable.\n```\nint x = 0;\nint y = 12;\nx += y++; // x is now 12, y is now 13\n```\nPostfix does the operation then increments.\nPrefix: Before the variable.\n```\nint z = 2;\nint y = 1;\ny += ++z; // y is 4, z is 3\n```\nPrefix increments then does the operation.\n\nA typical pattern for while loops is this.\n\n```\nint <my counter> = 0;\nwhile (<my counter> < <my num>) {\n    <my counter>++;\n    ...\n}\n```\n\nFor loops combine that. For loops have 3 parts: \n```\nfor (start; stop; step) {\n}\n```\nStart is a statement that runs when the for loop starts, such as a var declaration.\n\nStop is the condition checked every iteration, just like the while loop condition.\n\nStep is a expression that runs every iteration.\n```\nfor (start; stop; step) {\n}\n``\nbasically does\n```\nstart\nwhile(stop) {\n    ...\n    step\n}\n``\ne.g.\n```\nfor (int i = 0; i < 10; i++) {\n    ...\n}```",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n\n    int x = 0;\n    // TODO: Create a for loop that creates a integer i set to 1 and while x is less than or equal to 10 adds i to x then at the end of each iteration increment i\n    \n    IO::qout(\"%i\\n\", x);\n    // TODO: set x to 10, then while x is less than 100, add x / 3 to x.\n    // Challenge: Do this all in the start stop step of the forloop with no body.\n    \n    IO::qout(\"%i\", x);\n    return 0;\n}\n",
+    "expectedOutput": "15\n117",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson23.json",
+    "previous": "lesson22.json",
+    "nextLesson": "lesson24.json"
+}

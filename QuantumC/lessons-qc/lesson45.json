@@ -1,0 +1,13 @@
+{
+    "title": "Structs [Quiz]",
+    "description": "Quiz Time! (#4)\n\nThis tests:\n- defineing structs\n- initializing structs\n- accessing fields\n- modifing fields\n- passing structs to functions\nPut them together.\n\nTODO:\nCreate a struct called `Weapon` with a char* name, and a int damage\nCreate a struct called `Player` with a char* name, a int health, and a Weapon weapon\nWrite a function called `attack` that takes a Player by value and returns the damage of that player's weapon.\nIn main:\nCreate this Player:\n\nname: \"Knight\"\nhealth: 100\nweapon:\nname: \"Sword\"\ndamage: 25\nThen:\n1. Print the player's name.\n2. Print the weapon's name.\n3. Print the player's health.\n4. Print the weapon's damage.\n5. Call `attack` and print its return value.\n6. Change the player's health to 75.\n7. Change the weapon's damage to 40.\n8. Print the new health and damage.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// TODO: Define Weapon.\n\n// TODO: Define Player.\n\n// TODO: Write attack.\n\nint main() {\n    // TODO: Create the Player.\n    \n    // TODO: Print the initial information.\n    \n    // TODO: Call attack and print the result.\n    \n    // TODO: Modify the Player.\n    \n    // TODO: Print the modified information.\n    \n    return 0;\n}\n",
+    "expectedOutput": "Knight\nSword\n100\n25\n25\n75\n40",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson45.json",
+    "previous": "lesson44.json",
+    "nextLesson": "lesson46.json"
+}

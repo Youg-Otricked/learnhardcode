@@ -1,0 +1,13 @@
+{
+    "title": "Structs [Structs]",
+    "description": "A struct lets you create your own type (a `user type`. Creative, I know) by grouping multiple fields together.\nFor example:\n\nstruct Point {\n    int x;\n    int y;\n}\n\nThis creates a new type called `Point` with two fields: `x` and `y`.\nYou can then create a variable of that type:\n\nPoint p;\n\nThe fields belong to the struct, so a Point has both an `x` and a `y`.\nStructs are useful when several pieces of data belong together.\nFor example, instead of:\n\nint playerX;\nint playerY;\n\nyou can write:\n\nstruct Player {\n    int x;\n    int y;\n}\nPlayer player;\n\nBecause usertypes are still just types, you can put other structs (or even the same struct) in itself.\nTODO: Create a struct called `Person`.\nIt should contain a char* called `name` and an int called `age`\nDon't worry about giving the fields values yet.\nThat comes next.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// TODO: Define Person and create a Person variable.\n\n// Don't touch below this line.\nint main() {\n    // Ignore this\n    Person p;\n    p.name = \"name\";\n    p.age = 21;\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson41.json",
+    "previous": "lesson40.json",
+    "nextLesson": "lesson42.json"
+}

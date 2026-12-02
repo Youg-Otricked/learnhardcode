@@ -1,0 +1,13 @@
+{
+    "title": "Lambdas [Function Pointers]",
+    "description": "Pointers... again? \n\nLambdas are actually function pointers. And what are pointers but addresses of stuff! You can also take the address of functions with the & operator and pass them to a lambda.\n\nint shl_1(int a) {\n    return a << 1;\n}\nvoid do_3_times(int *a, fn(int a) -> int f) {\n    *a = f(*a);\n    *a = f(*a);\n    *a = f(*a);\n}\nint main() {\n    int x = 1;\n    do_3_times(&x, &shr_1);\n    return 0; // x is 1 * 2 * 2 * 2, which is 8\n}",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    IO::qout(\"No challenge, just read the lesson text.\\n\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson89.json",
+    "previous": "lesson88.json",
+    "nextLesson": null
+}

@@ -1,0 +1,13 @@
+{
+    "title": "Switch [Switch]",
+    "description": "What if we need to do specific things depending on a variables value. Do we just need to do\n\nif (x == 0) {\n    ...\n} else if (x == 1) {\n    ...\n} else if (x == 2) {\n    ...\n} else if (x == 4) {\n    ...\n} ...\n?\n\nNo. That's because of the switch statement. The syntax is this:\n\nswitch (value) {\n    case statements...\n}\n\nCase statements look like this:\n\n    case <value>:\n        code\n        break;\n\nor\n    case <value>: {\n        code\n        break;\n    }\n\nThe codeblock of a case statement runs if the value being switched on = the value.\nYou should make sure your case statements end in break; (Explained next lesson)\n\nYou can also make a default case if nothing matches.\n\n    default:\n        code\n        break;\n\nYou should wrap cases in braces if the top level declares variables or else they won't go out of scope.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n\n    for (int i = 0; i < 5; i++) {\n        // TODO: Make a switch that prints 10 for 1, 8 for 2, 7 for 3, 5 for 4, and 9 for 0. (All seperated by spaces)\n    }\n    return 0;\n}\n",
+    "expectedOutput": "9 10 8 7 5",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson29.json",
+    "previous": "lesson28.json",
+    "nextLesson": "lesson30.json"
+}

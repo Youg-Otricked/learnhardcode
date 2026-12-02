@@ -1,13 +1,13 @@
 {
-    "id": "lesson9.json",
-    "title": "Operators [Arithmetic]",
-    "description": "## Arithmetic\nQuarticC has standard math operators:\n- `+` addition\n- `-` subtraction\n- `*` multiplication\n- `/` division\n- `%` modulo\n- `^*` power (unique to QuarticC!)\n\n```qc\nint a = 10;\nint b = 3;\nIO::qout(\"%i\", a + b);  // 13\nIO::qout(\"%i\", a ^* 2); // 100\n```\n\n\n---\n## Assignment:\nBLINK calculates bit states. Given `bits` = 5, print:\n1. Total possible states (2 #^ bits)\n2. States divided by 4\n3. Remainder when divided by 3",
-    "starterCode": "int main() {\n    int bits = 5;\n    // Print the three calculations\n    return 0;\n}",
-    "expectedOutput": "32\n8\n2",
-    "nextLesson": "lesson10.json",
-    "previous": "lesson8.json",
-    "showButtons": false,
+    "title": "Basics [Modulus]",
+    "description": "The % operator gives the remainder after division.\nFor example:\n10 % 3 is 1.\nTODO: Fix the expression.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n\n    int x = 17;\n    int y = 5;\n    int remainder = x / y;\n    IO::qout(\"%i\\n\", remainder);\n    return 0;\n}\n",
+    "expectedOutput": "2",
+    "hint": "",
     "mode": "editor",
     "difficulty": "beginner",
-    "xp": "15"
+    "xp": "10",
+    "id": "lesson9.json",
+    "previous": "lesson8.json",
+    "nextLesson": "lesson10.json"
 }

@@ -1,0 +1,13 @@
+{
+    "title": "Classes [Access Control]",
+    "description": "Sometimes we don't want all code to be able to access everything. A lot of the time we only want users to be able to access the stuff they need. \nThis concept is called *encapsulation*.\nTo encapsulate data in classes, we use the `private` and `public` keywords. \nPublic is default, and says anybody can access this data, and private means only this class can access the data.\nAccess modifiers goes before the name and return type / member type.\n\nclass C {\n    public int x;\n    private int y;\n}\nint main() {\n    C x;\n    x.y; // ERROR: Cannot access private field\n    return 0;\n}",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    IO::qout(\"No lesson. Just read the comments\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson67.json",
+    "previous": "lesson66.json",
+    "nextLesson": "lesson68.json"
+}

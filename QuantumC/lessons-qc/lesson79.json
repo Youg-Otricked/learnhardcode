@@ -1,0 +1,13 @@
+{
+    "title": "Try Catch [Errors]",
+    "description": "C^4 supports errors. Obviously. Below is a example of error types & usage. \nError types are any:\n- Union\n- Enum\n- Struct with first field as a `int`\n- Comming Soon (hint: `_isError`)\n\nValues are considered in a error state if:\nUnion: The active state is _not_ tag 0 \n    int | char* = error if not int\nEnum: The active state is _not_ the first variant\n    enum ... { OK; Err; } = error if not OK\nStruct:\n    field 0 != 0",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// Don't touch below this line.\n\ntype MyErr = int | double;\ntype Err2 = char | double | float;\nMyErr err1() {\n    return 0.0; // error state (not first field, int)\n}\nErr2 err2() {\n    int res = try err1(); // explained later\n    return 'a'; \n}\n\nint main() {\n    err2() catch (e) {\n        IO::qout(\"caught a error: %d\", e as double);\n        return 0;\n    }; // explained later\n    return 1;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson79.json",
+    "previous": "lesson78.json",
+    "nextLesson": "lesson80.json"
+}

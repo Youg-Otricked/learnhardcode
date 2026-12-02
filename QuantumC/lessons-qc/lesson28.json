@@ -1,0 +1,13 @@
+{
+    "title": "Loops [Bonus Loop Dowhile]",
+    "description": "Some common while patterns have special loops:\n\n1. `loop`.\n\nThe `loop` loop is equivelant to `while (true)`.\n\n2. `do while`.\n\nDo while is like while however the condition is checked after the code runs, guaranteeing one code run.\n\n```qc\nint x = 0;\ndo {\n    // runs once despite x not being < 0 \n} while (x < 0);",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    IO::qout(\"Just read the comments\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson28.json",
+    "previous": "lesson27.json",
+    "nextLesson": "lesson29.json"
+}

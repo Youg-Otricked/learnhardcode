@@ -1,0 +1,13 @@
+{
+    "title": "Type Collections [Destructure]",
+    "description": "Tuples can be _destructured_, which puts their values into a series of lvalues.\n\n(int, int){ x, y } = mytuple;\n\nIf x and y are undeclared, it declares them, and if they are, then it assigns the variables the values.\n\nYou can also use this to declare multiple variables at once.\n\n(int, char*){ x, y } = (0, \"\");",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    IO::qout(\"No challenge, just read lesson text\\n\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson60.json",
+    "previous": "lesson59.json",
+    "nextLesson": "lesson61.json"
+}

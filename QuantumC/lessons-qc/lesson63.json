@@ -1,0 +1,13 @@
+{
+    "title": "Variadics [Variadics]",
+    "description": "Variadic functions can accept any number of arguments.\nTo make a function variadic, add `...` before the final parameter's name.\n\nint addALot(...args) {\n    ...\n}\n\nThe variadic parameter contains all arguments passed after the normal parameters.\nYou can check whether there are arguments remaining with `is_empty`, which returns a bool, true if there are no args left:\n\n`is_empty(args)\n\nYou can retrieve the next argument with `next`:\n\n`next(args, int)\n\nThe second argument to `next` is the type of the value being read.\n\nFor example:\n\nint addALot(...args) {\n    int res;\n    while (!`is_empty(args)) {\n        res += `next(args, int);\n    }\n    return res;\n}\n\nTODO: Write the `multiplyALot` function. It should accept any number\nof integer arguments and return their product.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// Don't touch below this line.\nint main() {\n    IO::qout(\"%i\", multiplyALot(2, 3, 4));\n    return 0;\n}\n",
+    "expectedOutput": "24",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson63.json",
+    "previous": "lesson62.json",
+    "nextLesson": "lesson64.json"
+}

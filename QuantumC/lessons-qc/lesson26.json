@@ -1,0 +1,13 @@
+{
+    "title": "Loops [Nested]",
+    "description": "Loops can also be nested. Yup. This is obviously usefull, but slow. Run the program and find out.\nIf its fast, you might just have a good PC. This simple 100000 iterations of 10000 iterations should take a second or two. Now imagine it was 100000 iterations of 100000 iterations.\n100000^2 iterations = 10000000000 total.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n\n    volatile int res = 0; // ignore the volatile bit\n    for (int i = 0; i < 100000; i++) {\n        for (int j = 0; j < 10000; j++) {\n            res += j;\n        }\n    }\n    IO::qout(\"%i\", res);\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson26.json",
+    "previous": "lesson25.json",
+    "nextLesson": "lesson27.json"
+}

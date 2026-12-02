@@ -1,0 +1,13 @@
+{
+    "title": "Qbools [Qif]",
+    "description": "qif statements are like if converted for qbool.\nqif (...) {\n    ...\n} qelse {\n}\n\nThe qif block runs if the condition is qtrue or both and the qelse block runs on qfalse. This means no blocks run on none.\n\nYou can also use qelif (else if for qbool), but it is less useful, as the qelse only applys to the last condition.\n\nTODO: Write a function called `describe` that takes a qbool.\n\nIt should:\n- print \"true\" if the value can be true\n- print \"false\" if the value can be false\nBecause `both` can be both true and false, calling:\ndescribe(both);\nshould print:\ntrue\nfalse",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// Don't touch below this line.\nint main() {\n    describe(qtrue);\n    describe(qfalse);\n    describe(both);\n    describe(none);\n    return 0;\n}\n",
+    "expectedOutput": "true\nfalse\ntrue\nfalse",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson38.json",
+    "previous": "lesson37.json",
+    "nextLesson": "lesson39.json"
+}

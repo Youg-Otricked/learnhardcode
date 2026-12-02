@@ -1,0 +1,13 @@
+{
+    "title": "Classes [Polymorphism]",
+    "description": "Polymorphism is a neccesary part of inheritance. It allows a pointer to be of the class OR ALL CHILD CLASSES at runtime.\nYou can only access fields/methods that are part of the pointers \"type\", not all fields and methods of the current child class, e.g. if the parent defines method doStuff\nand the child defines method doStuff2 even if the pointer currently holds the child, you can't use doStuff2\n\nclass Base {\n    virtual int four() {\n        return 4;\n    }\n}\nclass Child {\n    int four() override {\n        return 444;\n    }\n}\nint main() {\n    Base b;\n    Base *p = &b;\n    IO::qout(\"%i\", p->four()); // 4\n    Child c;\n    p = &c;\n    return p->four(); // 444\n}\n\nMethods that can be overriden (replaced) by the child class must be marked \"virtual\", and the overriders must put 'override' right before the open brace.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    IO::qout(\"No challenge. Just read the lesson\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson73.json",
+    "previous": "lesson72.json",
+    "nextLesson": "lesson74.json"
+}

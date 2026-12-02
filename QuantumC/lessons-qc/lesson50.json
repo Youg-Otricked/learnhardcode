@@ -1,0 +1,13 @@
+{
+    "title": "Manmemman [References]",
+    "description": "What if we want to pass the actual object without dealing with pointers?\nThat's what references are for. References are internally, just pointers to lvalues that auto-dereference.\nYou CANNOT reassign references, and they basically act like the variable they reference.\n\nint x;\nint& y = x;\ny = 12;\n\nYou cannot make references to references.\nYou can use references as function paramaters though.\n\nvoid addTo(int& lhs, int rhs) {\n    lhs += rhs;\n}\nint x = 12;\naddTo(x, 21); // x is now 33\n\nYou can also return references, but only for very specific reasons (explained later). One example is returning a reference to a element of a array on the heap.\nWhen returning a ref, you do need to worry about dangling references (just like dangling pointers).\nint& doStuff() {\n    int x = 12;\n    return x;\n} // x is a stack variable, went out of scope, now any use of the result returned by doStuff is UB and will most likely segfault. (Take a shot if you've heard that before)\n\n\nTODO: Create swap. It should take a 2 int&s, and swap them.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    int a = 10;\n    int b = 20;\n    swap(a, b);\n    if (a != 20 || b != 10) {\n        IO::qout(\"Fail: Swap did not swap\");\n        return 1;\n    }\n    IO::qout(\"PASS\");\n    return 0;\n}\n",
+    "expectedOutput": "PASS",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson50.json",
+    "previous": "lesson49.json",
+    "nextLesson": "lesson51.json"
+}

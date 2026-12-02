@@ -1,0 +1,13 @@
+{
+    "title": "Functions [Default Parameters]",
+    "description": "Parameters can have default values.\n\nA default parameter is used when the caller does not pass an arg for that parameter.\nFor example:\n\nint add(int a, int b = 10) {\n    return a + b;\n}\n\nadd(5)      // b is 10\nadd(5, 20)  // b is 20\n\nTODO: Write a function called `powerOf` which takes two integers:\n`x` and `power`.\n\nThe `power` parameter should default to 2.\n\nReturn x to the power of power.\n\nFor example:\n\npowerOf(2)     should return 4\npowerOf(2, 4)  should return 16\n\nHint: C^4 has a power operator: #^\nChallenge: Don't use it.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// Don't touch below this line.\nint main() {\n    IO::qout(\"%i, %i, %i\", powerOf(5), powerOf(2, 3), powerOf(10, 1));\n    return 0;\n}\n",
+    "expectedOutput": "25, 8, 10",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson33.json",
+    "previous": "lesson32.json",
+    "nextLesson": "lesson34.json"
+}

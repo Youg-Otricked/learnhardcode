@@ -1,0 +1,13 @@
+{
+    "title": "Defer [Files]",
+    "description": "C^4 provides simple intrinsics for working with files.\n`open(path, permissions)\n    Opens a file and returns its file descriptor as an int.\n    The permissions are given as a char*:\n        \"r\"  read\n        \"w\"  write, create, truncate\n        \"rw\"/\"r+\" read, write\n        \"a\" append, read, create\n        \"w+\" read, write, create, and truncate\n        \"a+\" read, write, create, append\n`close(fd)\n    Closes an open file descriptor.\n`read(fd, buffer, size)\n    Reads up to `size` bytes from the file descriptor into `buffer`.\n`write(fd, data)\n    Writes the contents of `data` to the file descriptor.\nFor example:\nint fd = `open(\"example.txt\", \"r\");\nchar buffer[128];\n`read(fd, buffer, 128);\n`close(fd);\n\nTODO:\nOpen \"test.txt\" for reading, read its contents into `buffer`,\nwrite the contents of `buffer` to stdout, and close the file.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// Don't touch below this line.\nint main() {\n    char buffer[128];\n\n    // Your code here.\n\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson61.json",
+    "previous": "lesson60.json",
+    "nextLesson": "lesson62.json"
+}

@@ -1,0 +1,13 @@
+{
+    "title": "Classes [Operator Overloading]",
+    "description": "Operator Overloading allows classes to define behavior to run when you use operators (such as +) on them. Operator overloads look like this.\n\noperator+(<other type> other)...\noperator-(<other type> other)...\n\nIt's as you would expect for all the other binops, then unary operator overloads just take no parameters, and then there are a few special ones.\n1. roperator\n    roperators run when the class is used as the _rhs_ of a expression. \n    Roperators exist for - / % #^ |> :> |>> << and <<< because those are the only ones which matter with a different rhs.\n    \n    roperator-(int lhs) {...}\n2. operator[]=\n    operator[]= runs on initialization with a array initializer. It takes a <type> * data and a int length.\n    It can also be used as a constructor (e.g. Array x = [1, 2, 3];), so your code must be safe for running on a uninitialized instance.\n3. operator[]\n    operator[] runs on subscript. Remember in the reference lesson I talked about returning references? This is where it is usefull. If you heap allocate your data, \n    you can make custom collection types subscript modify the data (for like x[1] = 2) by returning a REFERENCE to the data.\n4. _eval\n    _eval takes no arguments and returns a bool, the truthiness of the class. It is used when converting a class to truthiness.\n5. _destroy \n    _destroy is not automatically called, and is instead a convention to create as a method to clean up the classes heap allocations, then you can defer it at creation.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    IO::qout(\"No challenge. Just read the exercise\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson71.json",
+    "previous": "lesson70.json",
+    "nextLesson": "lesson72.json"
+}

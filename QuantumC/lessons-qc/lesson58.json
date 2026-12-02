@@ -1,0 +1,13 @@
+{
+    "title": "Type Collections [Unions]",
+    "description": "Unions allow a value to have many different types.\n\ntype Value = int | char*;\nValue x = 123;\nx = \"hello\";\n\nA union can contain any of the types listed in its definition.\nYou can use the `typeof` builtin to get the type of a value as a char*.\n\n`typeof(x);\n\nFor example:\n\nValue x = 123;\nIO::qout(\"%s\", `typeof(x)); // int\nx = \"hello\";\nIO::qout(\"%s\", `typeof(x)); // char*\n\nTo extract values from a union, you use a match, with the types as the cases and the name you want it as as in the parens you would use for tags in a switch.\n\nmatch (myUnion) {\n    int(i) => ...\n    char*(s) => ...\n}\n\nOr you can directly cast it, which doesn't require narrowing.\n\nmyUnion as int;\n\nTODO: Define the StatusCode union, which should be any integer or a char*.",
+    "starterCode": "// Don't touch below this line.\nint main() {\n    StatusCode code = 123;\n    code = \"OK\";\n    code = 0;\n    return code;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson58.json",
+    "previous": "lesson57.json",
+    "nextLesson": "lesson59.json"
+}

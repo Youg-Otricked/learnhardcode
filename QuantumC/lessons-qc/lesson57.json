@@ -1,0 +1,13 @@
+{
+    "title": "Type Collections [Aliases]",
+    "description": "To define a type alias, you use syntax like this.\n\ntype MyAlias = Type;\n\ne.g.\n\ntype Time = addr_t;\n\nTODO: Define the ErrCode alias, which should be equal to int",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    ErrCode x = 0;\n    IO::qout(\"Done?\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson57.json",
+    "previous": "lesson56.json",
+    "nextLesson": "lesson58.json"
+}

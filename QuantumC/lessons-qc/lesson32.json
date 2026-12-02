@@ -1,0 +1,13 @@
+{
+    "title": "Functions [Early Return]",
+    "description": "Return doesn't just produce a value, it stops the function.\n\nint divide(int x, int y) {\n    if (y == 0) {\n        IO::qout(\"Cannot divide by zero\");\n        return -1;\n    }\n    return x / y;\n}\n\nTODO: Write a function, isPositive, which returns false if x is less than 0 and otherwise returns true.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// Don't touch below this line.\nint main() {\n    IO::qout(\"%t, %t, %t\", isPositive(21), isPositive(-12), isPositive(0));\n    return 0;\n}\n",
+    "expectedOutput": "true, false, true",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson32.json",
+    "previous": "lesson31.json",
+    "nextLesson": "lesson33.json"
+}

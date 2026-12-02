@@ -1,0 +1,13 @@
+{
+    "title": "Loops [Break]",
+    "description": "What if we do\n```\nwhile (true) {\n}\n```\nHow do we stop?\n\nThat is the break statement.\n\nAll break does is exit the current loop.\n```\nwhile (true) {\n    IO::qout(\"true\");\n    break;\n}\n// Output: true\n```",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n\n    for (int i = 0; i < 10; i += 2) {\n        // TODO: if i == 5 break the loop.\n        IO::qout(\"%i \", i);\n        i--;\n    }\n    return 0;\n}\n",
+    "expectedOutput": "0 1 2 3 4",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson24.json",
+    "previous": "lesson23.json",
+    "nextLesson": "lesson25.json"
+}

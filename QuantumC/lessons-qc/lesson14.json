@@ -1,13 +1,13 @@
 {
-    "id": "lesson14.json",
-    "title": "Control Flow [switch]",
-    "description": "## switch\nWhen you have many conditions on the same value, use `switch` instead of chaining `else if`:\n\n```qc\nswitch (x) {\n    case 1:\n        IO::qout(\"One\");\n        break;\n    case 2:\n        IO::qout(\"Two\");\n        break;\n    default:\n        IO::qout(\"Other\");\n}\n```\n\n- Each `case` checks a value\n- `break` stops fallthrough\n- `default` catches everything else\n\nSwitch only works on _integers_. Those are whole number types. This is because of some computer magic I'll explain later.\n---\n## Assignment:\nBLINK maps memory useage states. Given `state`:\n- 0 -> print `Stopped`\n- 1 -> print `Free`\n- 2 -> print `Allocated`\n- anything else -> print `Full`",
-    "starterCode": "int main() {\n    int state = 2;\n    // Write your switch here\n    return 0;\n}",
-    "expectedOutput": "Allocated",
-    "nextLesson": "lesson15.json",
-    "previous": "lesson13.json",
-    "showButtons": false,
+    "title": "Basics [Main]",
+    "description": "all code starts in the first line of the `main` function. We will cover functions later\nall you need to know is main looks like this\n\nint main() {\n    // code goes here\n    return 0;\n}",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// TODO: wrap the code in the main function\nIO::qout(\"Hello, World!\");\n",
+    "expectedOutput": "",
+    "hint": "",
     "mode": "editor",
     "difficulty": "beginner",
-    "xp": "15"
+    "xp": "10",
+    "id": "lesson14.json",
+    "previous": "lesson13.json",
+    "nextLesson": "lesson15.json"
 }

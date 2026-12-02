@@ -1,0 +1,13 @@
+{
+    "title": "Tooling [Package Manager]",
+    "description": "QuarticC has a package and version manager (obviously). If you do not have it installed (you should if you use C^4lings), do.\nOnce doing so, install the latest version.\n\nqcm tooling install latest\n\nthen initialize this directory with a package, and create a namespace Math with a function add that takes 2 numbers and returns their sum in the main.qc file provided. \nThat is all.",
+    "starterCode": "// Don't touch below this line\nnamespace Exported {\n    #include<IO, std/io.hqc>\n}\nint main() {\n    IO::qout(\"Sadly, due to limitations of the browser, this lesson cannot be completed in browser.\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson82.json",
+    "previous": "lesson81.json",
+    "nextLesson": "lesson83.json"
+}

@@ -1,0 +1,13 @@
+{
+    "title": "Classes [Friend]",
+    "description": "Friend is a keyword that gives another class access to private and protected fields/methods.\n\nclass B {\n    friend A;\n    private int x;\n}\nclass A {\n    ... // uses B's private fields\n} // No compiler errors!\n\nFriendly is like friend but only for protected.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nclass User {\n    // Give Transaction access to protected fields only.\n    protected char* card_number;\n    User(char* card_number) {\n        this->card_number = card_number;\n    }\n}\nclass Transaction {\n    User *user;\n    Transaction(User *user) {\n        this->user = user;\n    }\n    void resolve() {\n        IO::qout(\"Resolving transaction for card number starting with %c\", user->card_number[0]);\n        return;\n    }\n}\nint main() {\n    User user = User(\"1234 5678 9102 9322\");\n    Transaction transaction = Transaction(&user);\n    transaction.resolve();\n    return 0;\n}\n",
+    "expectedOutput": "Resolving transaction for card number starting with 1",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson70.json",
+    "previous": "lesson69.json",
+    "nextLesson": "lesson71.json"
+}

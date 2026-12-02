@@ -1,0 +1,13 @@
+{
+    "title": "Structs [Initialization]",
+    "description": "Ok, so we have structs. What's the purpose if they can't store data?\nThere are 2 ways to initialize structs (assign them with values).\nWith:\nstruct Point {\n    int x;\n    int y;\n}\n\nWe could use:\n\n1. Ordered initialization\n    Point center = Point{0, 0};\nThe values are assigned to the fields in the order they are declared.\n`0` goes to `x`.\n`0` goes to `y`.\nSo:\n\nPoint p = {10, 20};\n\nmakes a Point where x is 10 and y is 20\np.x = 10;\np.y = 20;\n\n2. Keyed initialization\n    Point top_left = Point{x: -1, y: 1};\nWith keyed initialization, each value is explicitly assigned to a field by name.\nThis means the order does not matter:\n\nPoint top_left = Point{y: 1, x: -1};\n\nBoth fields are still initialized correctly.\nKeyed initialization can be useful when a struct has many fields, because it makes it clear which value belongs to which field.\n\nTo initialize nested structs, you just nest initializers.\n\nFor SINGLE layer initializers, during assignment specifically, you can omit the type.\nPoint top = {y: 1, x: -1};\n\nTODO: Create a struct called `Player` with a char* name, integer health and integer score.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    /* TODO: create two Players:\n    1. `player1` using ordered initialization:\n       name = \"Alice\"\n       health = 100\n       score = 0\n    2. `player2` using keyed initialization:\n       name = \"Bob\"\n       health = 75\n       score = 100\n    */\n    \n    // Don't touch below this line\n    IO::qout(\"%st, %st\", player1, player2);\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson42.json",
+    "previous": "lesson41.json",
+    "nextLesson": "lesson43.json"
+}

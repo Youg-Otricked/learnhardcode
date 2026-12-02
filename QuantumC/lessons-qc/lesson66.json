@@ -1,0 +1,13 @@
+{
+    "title": "Classes [Constructors]",
+    "description": "Unlike structs, classes cannot be initialize using initializer lists or map initializer. You may think this makes classes much worse than structs. That would be wrong.\nThat's because of a special method classes have. _Constructors_. Constructors are methods that are called to initialize (construct) a instance of a class.\nConstructors have no return types or return statements, and have the same name as the class.\n\nclass Point {\n    int x;\n    Point() {\n        this->x = 0;\n    }\n}\nPoint p = Point();\n\nIt's that simple.\n\nMethods can be \"overloaded\", which means that many methods can have the same name as long as they have different parameters.\n\nclass P {\n    void doStuff() {\n        ...\n    }\n    void doStuff(int x) {\n        ...\n    }\n    ...\n}\n\nThen when called, C^4 determines the constructor to call at compile time.\n\nConstructors can also be overloaded.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nstruct Website {\n    char* content;\n    char* framework;\n}\nstruct Backend {\n    char* language;\n}\n// Don't touch above this line\n/*\nTODO: Make the Server class. It should have fields Backend backend and Website site.\nIt should have a constructor which takes a Backend and a Website and set those fields in the class to them. \nIt should also have a overloaded update method, where overload 1 takes a website and overload 2 takes a backend and updates the fields accordingly.\nIt should have a serve method which prints the website's content, and a debug method which prints the website framework and backend language in the format:\n\nBackend: BACKEND_LANGUAGE. Frontend: FRONTEND_FRAMEWORK\\n\n*/\n\n// Don't touch below this line\nint main() {\n    Website old_frontend = Website{\"You failed\", \"Vue\"};\n    Website frontend = Website{\"You Passed\", \"React\"};\n    Backend backend = Backend{\"Zig\"};\n    Backend other_backend = Backend{\"C++\"};\n    Backend backend_3 = Backend{\"C^4\"};\n    Server server = Server(backend, old_frontend);\n    server.debug();\n    server.update(other_backend);\n    server.update(frontend);\n    server.update(backend_3);\n    server.debug();\n    server.serve();\n    return 0;\n}\n",
+    "expectedOutput": "Backend: Zig. Frontend: Vue\nBackend: C^4. Frontend: React\nYou Passed",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson66.json",
+    "previous": "lesson65.json",
+    "nextLesson": "lesson67.json"
+}

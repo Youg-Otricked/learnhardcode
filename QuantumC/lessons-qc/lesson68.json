@@ -1,0 +1,13 @@
+{
+    "title": "Classes [Inheritance]",
+    "description": "This ones a doozy.\nInheritance is a concept that allows derived (child) classes to be created, which copy (inherit) methods and fields from the parent class. \nThen, the child class can replace (override) methods of the parent class to have new code.\n\nclass Base {\n    int base;\n    void doStuff() {\n        this->base = 12;\n    }\n}\nclass Child : Base {\n    void doStuff() {\n        this->base = 42;\n    } // Replaces Base's doStuff\n}\n\nIn constructors to initialize parent fields, you can call the parent constructor by after the parenthesies putting a : PARENT_CALL \n\nclass Child {\n    Child() : Base() {\n        ...\n    }\n}\n\nThere is another access control modifier, protected. protected means that this field or method may only be accessed by this class, and child classes.\nThere is also the `final` keyword, which goes before the access modifier or type, and means this method is the final in the chain and cannot be overriden.\nYou can also make a entire class the final child in a chain using final class\n\nfinal class FinalChild : Child {\n    ...\n}\n\nThis means that FinalChild cannot be inherited from. NOT that Child cannot have any more children.\nTODO: Make the class Vehicle with a protected integer numWheels and char* brand, \n    a constructor that takes a brand, and sets the field accordingly and sets numWheels to -1,\n    and a void method print that prints the vehicle in the format:\n\nVehicle of brand BRAND with NUMWHEELS wheels.\\n\n\nMake a class Car that final inherits from Vehicle, and has a constructor that takes a brand, calls the parent constructor with brand, and sets numWheels to 4",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// Don't touch below this line.\nint main() {\n    Vehicle basic = Vehicle(\"No Brand\");\n    basic.print();\n    Car car = Car(\"Toyota\");\n    car.print();\n    return 0;\n}\n",
+    "expectedOutput": "Vehicle of brand No Brand with -1 wheels.\nVehicle of brand Toyota with 4 wheels.",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson68.json",
+    "previous": "lesson67.json",
+    "nextLesson": "lesson69.json"
+}

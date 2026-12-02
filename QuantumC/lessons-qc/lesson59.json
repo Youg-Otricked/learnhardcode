@@ -1,0 +1,13 @@
+{
+    "title": "Type Collections [Tuples]",
+    "description": "Tuples are like structs but fields don't have names... and they also don't have names.\n\nSo how do we access fields?\n\nNumbers.\n\n(int, int) x = (123, 321);\nx.0 // 0th field is 123\n\nTuple types are comma seperated types wrapped in parenthesies, and tuple literals are comma seperated values wrapped in parenthesies.\n\nTODO: Define a alias for a tuple of int and int as Coordinate.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// Alias here.\n\n// TODO: Define a makeCoordinate function taking a int x and int y returning a Coordinate of x and y\n\n// TODO: Define a unpackCoordinate function taking a Coordinate and returning it's x and y.\n\nint main() {\n    int x, int y = unpackCoordinate(makeCoordinate(213, 321));\n    IO::qout(\"%i\", x + y);\n    return 0;\n}\n",
+    "expectedOutput": "534",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson59.json",
+    "previous": "lesson58.json",
+    "nextLesson": "lesson60.json"
+}

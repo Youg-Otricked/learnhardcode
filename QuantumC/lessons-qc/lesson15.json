@@ -1,18 +1,13 @@
 {
-    "id": "lesson15.json",
-    "title": "Control Flow [Why break?]",
-    "description": "## Why break?\nYou might wonder why `switch` needs `break` after each case. Without it, execution **falls through** to the next case:\n\n```qc\nint x = 1;\nswitch (x) {\n    case 1:\n        IO::qout(\"One\");\n    case 2:\n        IO::qout(\"Two\");\n        break;\n    case 3:\n        IO::qout(\"Three\");\n        break;\n}\n```\nOutput:\n```\nOne\nTwo\n```\n\nCase 1 matched, printed \"One\", then fell through to case 2 and printed \"Two\" before hitting `break`.\n\nThis is usually a bug, but sometimes useful:\n```qc\nswitch (day) {\n    case 1:\n    case 2:\n    case 3:\n    case 4:\n    case 5:\n        IO::qout(\"Weekday\");\n        break;\n    case 6:\n    case 7:\n        IO::qout(\"Weekend\");\n        break;\n}\n```\n\n\n---\n## Question:\nWhat is the output if `x = 2`?\n```qc\nswitch (x) {\n    case 1:\n        IO::qout(\"A\");\n    case 2:\n        IO::qout(\"B\");\n    case 3:\n        IO::qout(\"C\");\n        break;\n}\n```",
-    "starterCode": "",
-    "expectedOutput": "",
-    "nextLesson": "lesson17.json",
-    "previous": "lesson15.json",
-    "showButtons": true,
-    "correct": "b3",
-    "b1t": "B",
-    "b2t": "A\nB\nC",
-    "b3t": "B\nC",
-    "b4t": "B\nC\nD",
+    "title": "If [Bool]",
+    "description": "The bool type stores `true` or `false`\n\nbool flag = true;\nTODO: Make a boolean called finished and assign it to true",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n\n    // Don't touch below this line\n    IO::qout(\"%t\", finished);\n    return 0;\n}\n",
+    "expectedOutput": "true",
+    "hint": "",
     "mode": "editor",
-    "difficulty": "basic",
-    "xp": "15"
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson15.json",
+    "previous": "lesson14.json",
+    "nextLesson": "lesson16.json"
 }

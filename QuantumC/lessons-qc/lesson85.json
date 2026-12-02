@@ -1,0 +1,13 @@
+{
+    "title": "Iterators [Iterators]",
+    "description": "Iterators allow you to perform operations on user defined collections.\nForeach uses iterators!\n\nTo define a iterator:\n\n1. Your class to be iterted:\n    * Must have a `_begin` method which returns a iterator to the start of the class.\n    * Should have a `_end` method which returns a iterator beyond the end of a class.\n2. Your iterator:\n    * Must define `_next` which returns a reference to the this element & advances;\n    * Must define `_atEnd` which returns true if there is nothing left to iterate\n    * Should define a `_prev` which returns a reference to the previous element and advances backwards\n    * Should define a `_atBegin` which returns true if there is nothing left to reverse-iterate\n    * Should define a `_moveTo` method which \n    * Can define a `_map` method which takes a lambda and maps each element through that lambda and returns a new iterator (that mapped collection)\n    * If defines a `_map` make sure to define _collect which collects the iterator to a collection\n    * Can define a `_filter` method which takes a lambda of element type which returns bool returns a iterator of only the elements that are true for that lambda\n    * Can define a `_inval_destroy` method which invalidates the collection this iterator iterates\n    * Can define a `_take` method which takes a int and returns a iterator to the first <the int> elements\n    * Can define a `_drop` method which takes a int and returns a iterator skipping the first <the int> elements\n`",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    IO::qout(\"No exercise. Just read the lesson\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson85.json",
+    "previous": "lesson84.json",
+    "nextLesson": "lesson86.json"
+}

@@ -1,0 +1,13 @@
+{
+    "title": "Intrinsics [Conversions]",
+    "description": "C^4 has several intrinsics for explicitly converting values between types.\n`to_int converts a value to an int.\n`to_double converts a value to a double.\n`to_float converts a value to a float.\n`to_qbool converts a value to a qbool.\n`to_char converts a value to a char.\nFor example:\n\nint x = `to_int(12.7); // 12\ndouble y = `to_double(12); // 12.0\nbool b = `to_bool(1); // true\nchar c = `to_char(65); // A (ascii number 65)\n\nThese conversions are explicit. C^4 will not automatically perform\nevery possible conversion for you. \nThe only implicit conversions are:\n1. Widening numbers\n   int -> double\n   float -> double\n2. Truthiness\n\nShortening is not automatic:\n   float -> int\n   double -> float\n   double -> int\nTODO: Write a function called `describeNumber` which takes a double.\nConvert the number to an int and print it.\nFor example:\ndescribeNumber(42.8);\nshould print:\n42",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// Don't touch below this line.\nint main() {\n    describeNumber(42.8);\n    describeNumber(123.456);\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson40.json",
+    "previous": "lesson39.json",
+    "nextLesson": "lesson41.json"
+}

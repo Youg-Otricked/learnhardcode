@@ -1,0 +1,13 @@
+{
+    "title": "Lambdas [Lambdas]",
+    "description": "Lambdas allow you to pass a function... to a function!\n\nLambda type syntax is as follows:\n\nfn(type name, type name, ...) -> return_types\n\nFor example,\n\nvoid map<T>(T arg1, fn(T arg1) -> T x) {\n    x(arg1);\n}\n\nYou can create a lambda by putting braces after a lambda type.\n\nfn (int x) -> int {\n    return x;\n}\n\nSo you could call map like this:\n\nmap<int>(123, fn(int x) -> int { reuturn x; });\n\n\nAssignment:\n\nComplete the map function. It should take a StringView* and a lambda that takes a char and returns a char and set every char in the stringview to the result of the function for the original value about the char.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// struct StringView\n// data is a pointer to possibly non-null-terminated string data\n// length is the length of the stringview\nstruct StringView {\n    char *data;\n    addr_t length;\n}\n\n// finish map here\nvoid map(StringView *str/*, ? */) {\n    // ...\n}\n\n// don't touch below this line.\nint main() {\n    StringView s = {\"Hello, World!\", 13};\n    map(&s, fn(char c) -> char {\n        return ((c >= 'a' && c <= 'c') ? c - 32 : c);\n    });\n    IO::qout(\"Text: %c%c%c%c%c%c%c%c%c%c%c%c%c\\n\", s.data[0], s.data[1], s.data[2], s.data[3], s.data[4], s.data[5], s.data[6], s.data[7], s.data[8], s.data[9], s.data[10], s.data[11], s.data[12]);\n    map(&s, fn(char c) -> char {\n        return ((c == ',' || c == '!' || c == ' ') ? '-' : c);\n    });\n    IO::qout(\"Text: %c%c%c%c%c%c%c%c%c%c%c%c%c\\n\", s.data[0], s.data[1], s.data[2], s.data[3], s.data[4], s.data[5], s.data[6], s.data[7], s.data[8], s.data[9], s.data[10], s.data[11], s.data[12]);\n    return 0;\n}\n",
+    "expectedOutput": "Text: HELLO, WORLD!\nText: HELLO--WORLD-",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson88.json",
+    "previous": "lesson87.json",
+    "nextLesson": "lesson89.json"
+}

@@ -1,0 +1,13 @@
+{
+    "title": "Cinterop [Cinterop]",
+    "description": "C^4 can use any C ABI (extern \"C\" code). You do this by:\n1. In your source code:\n```\nforeign:\n...your function headers here (e.g.)\nint add(int a, int b);\n:foreign\n```\n2. Either:\n(Note that . is always a searchdir)\n- In the compile command:\n    Add your link librarys and link. To add a link search directory:\n        add -Lyour_directory to the compile command\n    To link a library from a search dir (. is default)\n        add -lyour_lib to the compile command to link a .so/.a file in the current dir titled lib<name>.extention\n        add -laspecificfile to link that exact file.\n    To add a specific link command\n        add -Wl,COMMAND\n- In the file\n    add `#searchdir<dir>` to add -LTHATDIR to the command.\n    add `#link<name>` to add -lNAME to the compile command.\nTo extern \"C\" code wrap code in a \nextern:\n:extern block.\n\nYou can also include from \".hqc\" files, which can also have the link preproccessers, so you don't need to compile entire librarys every compile and instead just \ninclude from .so/.a's",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    IO::qout(\"No challenge, just read the text\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson78.json",
+    "previous": "lesson77.json",
+    "nextLesson": "lesson79.json"
+}

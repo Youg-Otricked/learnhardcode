@@ -1,0 +1,13 @@
+{
+    "title": "Namespaces [Namespaces]",
+    "description": "Namespaces are very simple. They are named organizers for code.\n\nnamespace MyNamespace {\n    class ...\n    ...\n    ...\n}\n\nYou can put anything inside a namespace (including other namespaces), and access it with the :: (scope) operator (remember it from static classes?)\n\nnamespace Math {\n    int add(int a, int b) {\n        ...\n    }\n}\nMath::add(123, 321);\n...\n\nYou've been using one for a while! IO is a namespace with the qout function in it.\n\nIO::qout\n\nTODO: Create the sumultiply function in the math namespace which should take int a and int b return a * b + a * b",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nnamespace Math {\n    // TODO\n}\n// Don't touch below this line.\nint main() {\n    IO::qout(\"%i\", Math::sumultiply(123, 321));\n    return 0;\n}\n",
+    "expectedOutput": "78966",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson76.json",
+    "previous": "lesson75.json",
+    "nextLesson": "lesson77.json"
+}

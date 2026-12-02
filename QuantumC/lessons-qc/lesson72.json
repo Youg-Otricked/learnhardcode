@@ -1,0 +1,13 @@
+{
+    "title": "Classes [Abstract]",
+    "description": "abstract classes are very simple. They are just classes that cannot be instantiated, have static members, or have constructors. They only exist to be inherited from.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    IO::qout(\"No challenge, just read the lesson\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson72.json",
+    "previous": "lesson71.json",
+    "nextLesson": "lesson73.json"
+}

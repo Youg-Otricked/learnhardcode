@@ -1,0 +1,13 @@
+{
+    "title": "Structs [Pass By Value]",
+    "description": "Structs are passed by value.\nThat means when you pass a struct to a function, the function receives a copy of the struct.\nFor example:\n\nstruct Point {\n    int x;\n    int y;\n}\nvoid move(Point p) {\n    p.x += 10;\n    p.y += 10;\n}\nPoint point = {1, 2};\nmove(point);\n\nThe `p` inside `move` is a copy of `point`.\nChanging `p` does not change the original `point`.\n\nTODO: Create a struct called `Player` with an `int health` field.\nWrite a function called `damage` that takes a Player by value and\nsubtracts 25 from its health.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// TODO: Define Player.\n\n// TODO: Write damage.\n\n// Don't touch below this line.\nint main() {\n    Player player = {100};\n    IO::qout(\"Before damage: %i\\n\", player.health);\n    damage(player);\n    IO::qout(\"After damage: %i\", player.health);\n    return 0;\n}\n",
+    "expectedOutput": "Before damage: 100\nAfter damage: 100",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson44.json",
+    "previous": "lesson43.json",
+    "nextLesson": "lesson45.json"
+}

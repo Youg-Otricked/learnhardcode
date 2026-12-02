@@ -1,0 +1,13 @@
+{
+    "title": "Classes [Quiz]",
+    "description": "QUIZ TIME! (#6)\n\nThis tests:\n- Classes\n- Inheritance\n- Abstract Classes\n- Final Classes\n- Polymorphism\n\nTODO: Create a abstract class, Computer, with a int disk_size, a int cpu_cores, and a double cpu_ghz.\nTODO: Create a child final class PersonalComputer from Computer, with an additional char* os, and a constructor that takes a double disk_size_tb, and should set disk_size\nto that number * 1000 (casted to int), a int cpu_cores, a double cpu_ghz, and a char* os, and sets those accordingly.\nTODO: Create a child final class Server, with an additional int max_users, and a constructor that takes a double disk_size_tb, int cpu_cores, double\n cpu_ghz, and int max_users and sets those respectively, similar to the PersonalComputer constructor.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    // TODO: Create a PersonalComputer with 1.5 tb of storage 4 cores 3.1 ghz and \"Linux\" as the OS\n    // TODO: Create a Server server with 10 tb of storage 24 cores 5.0 ghz and 1000 max users\n    // TODO: Create a Computer *computer set to the address of the PersonalComputer.\n    // Don't touch below this line.\n    IO::qout(\"%i\\n\", computer->disk_size);\n    computer = &server;\n    IO::qout(\"%i, %i\", computer->disk_size, computer->cpu_cores);\n    return 0;\n}\n",
+    "expectedOutput": "Linux, 1500\n10000, 24, 1000",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson74.json",
+    "previous": "lesson73.json",
+    "nextLesson": "lesson75.json"
+}

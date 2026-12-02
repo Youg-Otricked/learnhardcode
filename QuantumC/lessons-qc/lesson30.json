@@ -1,0 +1,13 @@
+{
+    "title": "Switch [Fallthrough]",
+    "description": "Why did we need those break statements in the switch?\n\nThat's because somthing called _fallthrough_.\nIf you don't have break statements, after hitting a case the switch will keep moving to the next case. At first this seems just bad, until you realize you can do somthing like this.\n\nint day = 7;\nswitch (day) {\n    case 2:\n    case 3:\n    case 4:\n    case 5:\n    case 6:\n        IO::qout(\"Weekday\");\n        break;\n    case 1:\n    case 7:\n        IO::qout(\"Weekend\");\n        break;\n}\n\nUsing fallthrough allows you to avoid repeating yourself.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n\n    int perm = 1;\n    // TODO: Using 3 cases with fallthrough, make it so if perm is 1 it prints delete, write, and read, (seperated by space), if perm is 2 it prints write and read\n    // Still seperated by space and if perm is 3 it just prints read.\n\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson30.json",
+    "previous": "lesson29.json",
+    "nextLesson": "lesson31.json"
+}

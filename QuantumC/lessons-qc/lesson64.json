@@ -1,0 +1,13 @@
+{
+    "title": "Inline Asm [Inline Asm]",
+    "description": "C^4 supports inline assembly with the `inline builtin.\nThe first argument is the assembly string:\n\n`inline(R\"(\n    mov rax, 1\n)\");\n\nOperands can be referenced in the assembly string with placeholders.\n    $0r   Put operand 0 in a register.\n    $0m   Put operand 0 in memory.\n    $0i   Require operand 0 to be an immediate integer.\n    $0g   Let the compiler choose the best location.\n\nOutput operands are marked with `=`:\n    $0=r  Operand 0 is an output in a register.\n    $0=m  Operand 0 is an output in memory.\n\nOutput operands must come before input operands.\nThe operands are passed after the assembly string. The final argument\nis the clobber string, which tells the compiler what the assembly modifies.\nFor example:\n\nint x = 10;\n`inline(R\"(\n    add $0r, $1r\n)\", x, 5, \"~{cc}\");",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// Don't touch below this line.\nint main() {\n    IO::qout(\"No challenge for this lesson\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson64.json",
+    "previous": "lesson63.json",
+    "nextLesson": "lesson65.json"
+}

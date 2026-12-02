@@ -1,0 +1,13 @@
+{
+    "title": "Manmemman [Ownership]",
+    "description": "Note: Over this lesson terms such as \"inval\" will be used. This means \"This pointer will be freed or made invalid by some other mean\".\nOwnership basically is just the guessing game of \"Who frees what\".\n\nThere are a few rules:\n- You created it as a heap pointer and passed it to a function that expects a stack pointer. - You free.\n- You created it as a heap pointer and passed it to a function that expectes a heap pointer. - Do any comments / docs for the function say \"inval <the pointer>\"\n    ? Yes - It frees\n    : No - You free\n- It is created and returned as a heap pointer from a function. - Is it explicitly documented to be automatically freed\n    ? Yes - It frees\n    : No - You free\n- Passing pointers by reference. - Do any comments / docs say \"inval <the pointer>\"\n    ? Yes - It frees\n    : No - You free\n- A heap pointer is assigned/copied to another pointer.\n  - The new pointer does NOT become an owner.\n  - The original owner remains responsible for freeing it.\n- A heap pointer is stored inside a struct.\n  - Unless explicitly documented otherwise, storing the pointer does NOT transfer ownership.\n  - The original owner still frees it.\n- A function returns a heap pointer that it did not create.\n  - Unless explicitly documented otherwise, ownership does NOT transfer.\n  - The existing owner still frees it.\n- A pointer is passed to a function that expects a pointer by value.\n  - Passing it does NOT transfer ownership unless documented with `inval`.\n- A heap pointer is passed to `realloc` (explained later).\n  - The allocation remains owned by the caller.\n  - If `realloc` succeeds, the returned pointer is now the owner.\n  - inval the old pointer.\n- Multiple pointers point to the same heap allocation.\n  - Only the owner frees the allocation.\n  - inval all other pointers when the owner frees it.\n- A reference is created from a heap pointer.\n  - The reference does not gain ownership.\n  - The pointer that owns the allocation remains responsible for freeing it.\n  - Freeing the allocation = inval reference.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    IO::qout(\"No lesson. Just read the comments in this file\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson51.json",
+    "previous": "lesson50.json",
+    "nextLesson": "lesson52.json"
+}

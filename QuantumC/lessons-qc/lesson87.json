@@ -1,0 +1,13 @@
+{
+    "title": "Modifiers [Modifiers]",
+    "description": "Modifiers let you wrap functions and values in custom behavior.\n\nmodifier async {\n    on_call {\n        ...\n        proceed();\n        ...\n    }\n    on_return {\n        returns = ...\n        ...\n    }\n}\nmodifier await {\n    on_use {\n        ...\n        return value;\n    }\n}\n\nasync ...\n\nawait myFunc();\n\nproceed() in on call = on_return(theFunction());\nreturns is a reference to the return value.\nvalue in on_use is the value being on_used'",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n    IO::qout(\"No challenge\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson87.json",
+    "previous": "lesson86.json",
+    "nextLesson": "lesson88.json"
+}

@@ -1,0 +1,13 @@
+{
+    "title": "Manmemman [Arrays]",
+    "description": "Arrays are just conitguous blocks of memory. Array types are just types ending in [].\n\nint[] my_arr;\nint[][] my_array_arr; // array of arrays.\n\nYou can also give arrays fixed sizes.\n\nint[3] my_arr; // array of 3 ints\n\nTo initialize a array you use a array literal.\n\nint[] my_arr = [1, 2, 3, 4, 5];\n\nYou can also default initialize.\n\ndouble[1000] my_arr = [double, 1000]; // empty array of 1000 doubles\n\nTo access a specific element of an array you use the [] operator.\n\nmy_arr[0]; // the first element.\n\nThe reason the first element is 0 will be explained soon.\nArrays can also \"decay\" to pointers, meaning that they can be assigned & casted to pointers.\n\nint *x = [1, 2, 3];\n\nThis create a pointer x which's value is 1, and 4 and 8 bytes after it there is 2 and 3.\nPointers actually have arithmetic operators:\n\npointer - pointer: returns the amount of bytes between 2 pointers\npointer + number: returns a pointer that is a pointer to the pointers memory address + the element type (e.g. int for int*)'s size in bytes * the amount\npointer - number: above for -\n\nThe [] operator can be used on pointers too, and just means *(pointer + index), which is why [0] is the first index, because sizeof int is 4,\nso on a int* [1] would give 4 so [1] would give the _second_ element, because its the pointer(which points to the 1st element) + 4 (the second element) dereferenced.\n\nAll arrays decay to pointers in function parameters, so instead of using [] as the type you are recomended to use pointer types to be more accurate.\nHence char* is actually a pointer to an array of chars!\n\nchar *s = \"Char *\";\n\nHere, s is ['C', 'h', 'a', 'r', ' ', '*', '\\0'];\n\nThere is a special type of loop to iterate over fixed size (non pointer) arrays, foreach.\n\nforeach (int i in my_array) {\n    ...\n}\n\nTODO: Write a strlen function!\nJust go through the char * argument incrementing a counter and then return when the char is \\0.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// Don't touch below this line\nint main() {\n    if (strlen(\"\") != 0) {\n        IO::qout(\"Empty char*s length should be 0\");\n        return 1;\n    }\n    if (strlen(\"Hello\") != 5) {\n        IO::qout(\"Expected the length of hello to be 5\");\n        return 1;\n    }\n    IO::qout(\"PASS\");\n    return 0;\n}\n",
+    "expectedOutput": "Cannot reserve negative amount of cores\nToo few cores left\nPASS",
+    "hint": "Make sure not to count the null terminator (`\\0`)",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson49.json",
+    "previous": "lesson48.json",
+    "nextLesson": "lesson50.json"
+}

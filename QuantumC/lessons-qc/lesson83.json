@@ -1,0 +1,13 @@
+{
+    "title": "Tooling [Making Packages And Apis]",
+    "description": "qcm isnt just for your own projects. You can create librarys (packages) using qcm for other people to install & include, the same way we used the `std` library in the \ninclude lesson.\n\nA package that's meant to be included by others needs an API: a namespace your callers are meant to use, versioned so they know what they're depending on.\n1. Delete the main.qc, scope.yaml, and all the subdirectorys created by qcm init, then re-run it with the api/lib option set to Y.\n2. In the lib/lib.qc file created, create a Api namespace with a greet function that prints \"Hello, World\"\n3. Bump the version in your package manifest (scope.yaml).\n\nThat is all.",
+    "starterCode": "// Don't touch below this line\nnamespace Exported {\n    #include<IO, std/io.hqc>\n}\nint main() {\n    IO::qout(\"Sadly, due to limitations of the browser, this lesson cannot be completed in browser.\");\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson83.json",
+    "previous": "lesson82.json",
+    "nextLesson": "lesson84.json"
+}

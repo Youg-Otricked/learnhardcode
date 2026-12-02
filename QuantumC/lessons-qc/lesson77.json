@@ -1,0 +1,13 @@
+{
+    "title": "Include [Include]",
+    "description": "In QuarticC, you cannot include from files. You include _namespaces_ from files. To include from a file, you first create the Exported namespace.\n\nnamespace Exported {\n\n}\n\nThen in that namespace, you can put the include statements. include syntax is as follows;\n```\n#include<Namespace1, Namespace2::Nested, myfile.qc> // Nested namespaces are allowed to include only the nested!\n```\nstd is a builtin alias for ~/.qc/lib/std. To include the IO namespace from the stdlib, you can use\n```\nnamespace Exported {\n    #include<IO, std/io.hqc>\n}\n```\n\nYou have been seeing includes in these files from the very start! Look at any previous lesson, and you will see us include the IO namespace! That is where the printing and input functions are in the standard library.\nIO::qout is one you've been using a lot, but there is also:\nIO::getWord: returns a heap allocated (you must free) char* containing up to the next space of user input\nIO::getLine: returns a heap allocated (you must free) char* containing up to the next \\n of user input\n\nThere's actutally a lot of standard library files: They are all in different subdirectorys. \nAll collection types (Vector, List, etc) are in the collections directory\nAgebraic datatypes are in the types directory (Optional)\nMath stuff is in math, and most other things are in the root. \nIf your ever not sure where a file is, you can find the standard library in the ~/.qc/lib/std directory. \n\nTODO: Include the Vector namespace from the standard library.",
+    "starterCode": "// Put the includes here\n\n// Don't touch below this line.\nint main() {\n    Vector::Vec<int> vec = [1, 2, 3];\n    return 0;\n}\n",
+    "expectedOutput": "",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson77.json",
+    "previous": "lesson76.json",
+    "nextLesson": "lesson78.json"
+}

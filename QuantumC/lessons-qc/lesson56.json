@@ -1,0 +1,13 @@
+{
+    "title": "Enums [Enums]",
+    "description": "In C^4, enums are simple. They are collections of constant values.\n\nenum Directions {\n    NORTH = 1;\n    SOUTH = 2;\n    EAST = 3;\n    WEST = 4;\n}\n\nTo access a member of a enum, you use the . operator.\n\nDirections.EAST;\n\nYou can use enums as types just like any user types. Enums are much better than sentinial values.\n\nTODO: Define the ErrorCode enum. It should have the following members.\n- OK: 200\n- NOT_FOUND: 404\n- OH_GOD: 500\n- PAYMENT_REQUIRED: 402\n- IM_A_TEAPOT: 418\n\nEnums can also have _tags_, basically variables stored with the enums data. Normally, you can't access tags.\n\nenum OptionalInt {\n    Value(int);\n    None;\n}\n\nHowever, you can access tags in a _match_ statement, which is like `switch`, but it is always exhaustive, meaning all values must be covered (all enum cases on enums, or must have a default branch on non-enum).\n\nmatch (my_optional) {\n    OptionalInt.Value(x) // if the _discriminant_ stored (the integer value of the enum member) is OptionalInt.Value (0), then extract the tag as name x\n        => ... // code will run if descriminant is stored as OptionalInt.Value\n    OptionalInt.None => ... // other case\n}\n\nOr if you don't want to cover every case:\n\nmatch ... {\n    ...\n    default => // every case not handled goes here.\n}",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// Don't touch below this line.\nint main() {\n    IO::qout(\"%i, \", ErrorCode.NOT_FOUND);\n    IO::qout(\"%i\", ErrorCode.IM_A_TEAPOT);\n    return 0;\n}\n",
+    "expectedOutput": "404, 418",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson56.json",
+    "previous": "lesson55.json",
+    "nextLesson": "lesson57.json"
+}

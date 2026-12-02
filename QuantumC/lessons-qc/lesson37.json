@@ -1,0 +1,13 @@
+{
+    "title": "Qbools [Qbool]",
+    "description": "qbools are like bools... but 4.\nBinary is just a number system. Binary works like this:\n\nA 1 or 0 is a bit.\nThen, each additional bit is another power of 2.\n\n0 0 0\n^ ^ ^\n4 2 1\n\nWhich means 101 is 5\n\n1 0 1\n^ ^ ^\n4 2 1\n\n4 + 0 + 1 = 5\n\nA byte is 8 bits\n\n1   0  1  0  1 0 1 0\n^   ^  ^  ^  ^ ^ ^ ^\n128 64 32 16 8 4 2 1\n\n128 + 32 + 8 + 2 = 170\n\nBools are just a single binary bit. False = 0, true = 1.\nQBools are just i2's. \n\nnone = 0\nqfalse = 1\nqtrue = 2\nboth = 3\n\nQBools have 8 special operators:\n\n===: ==, but both and none instead of true and false\n!==: above for !=\n&&&: If both sides can be true (qtrue or both) AND any side is both, then both, otherwise qtrue, otherwise if any side can be true, qfalse, otherwise none\n|||: If any side is both then both otherwise if any side is qtrue then qtrue otherwise if any side is qfalse then qfalse otherwise none\n!!: qtrue and qfalse swap, both and none swap\n^^: Any combination of qfalse and none only is none, qtrue qnd qtrue or both and both is qfalse, and otherwise both\n&|&: If both sides can be true, normal boolean true, otherwise normal boolean false\n|&|: If any side can be true, normal boolean true, else norlal boolean false",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// TODO: Create isTrue, which takes a qbool and returns true if it can be true and false otherwise.\n\n// Don't touch below this line\nint main() {\n    IO::qout(\"%t, %t\", isTrue(qfalse), isTrue(both));\n    return 0;\n}\n",
+    "expectedOutput": "false, true",
+    "hint": "Use |&| and a non-trueable value or &|& and a can be true as the rhs and the value as the rhs.",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson37.json",
+    "previous": "lesson36.json",
+    "nextLesson": "lesson38.json"
+}

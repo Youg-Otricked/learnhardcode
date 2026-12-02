@@ -1,13 +1,13 @@
 {
-    "id": "lesson18.json",
-    "title": "Loops [break & continue]",
-    "description": "## break\n`break` exits a loop immediately:\n\n```qc\nfor (int i = 0; i < 10; i++) {\n    if (i == 5) break;\n    IO::qout(\"%i\", i);\n}\n// 0, 1, 2, 3, 4\n```\n\n## continue\n`continue` skips to the next iteration:\n\n```qc\nfor (int i = 0; i < 6; i++) {\n    if (i == 3) continue;\n    IO::qout(\"%i\", i);\n}\n// 0, 1, 2, 4, 5\n```\n\n\n---\n## Assignment:\nBLINK scans cores 0 through 15. Core 7 is offline (skip it with `continue`). If a core number exceeds 12, abort the scan with `break`. Print `Scanning core X` for each scanned core.",
-    "starterCode": "int main() {\n    // Write your loop here\n    return 0;\n}",
-    "expectedOutput": "Scanning core 0\nScanning core 1\nScanning core 2\nScanning core 3\nScanning core 4\nScanning core 5\nScanning core 6\nScanning core 8\nScanning core 9\nScanning core 10\nScanning core 11\nScanning core 12",
-    "nextLesson": "lesson19.json",
-    "previous": "lesson17.json",
-    "showButtons": false,
+    "title": "If [If]",
+    "description": "whats the point of code if it always does the exact same thing in the exact same order all inline?\n\nthat's what if is for. If introduces conditional execution.\n\n```\nif (boolean_value) {\n    // code runs if the value is true\n}\n```\nif you put a non-boolean as the value it is converted to truthiness\n\nScope:\n\nVariables go \"out of scope\" when a if block ends, meaning\n\nif (...) {\n    int x = 0;\n} // x no longer exists.\n\nIf you declare a variable in a block (somthing wrapped in {}) when that block ends that variable goes out-of-scope (is deleted)",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\nint main() {\n\n    int x = 42;\n    // TODO: Make a if statment that prints x + 12 if x is <= 42\n    \n    // Don't touch below this line.\n    return 0;\n}\n",
+    "expectedOutput": "54",
+    "hint": "",
     "mode": "editor",
     "difficulty": "beginner",
-    "xp": "15"
+    "xp": "10",
+    "id": "lesson18.json",
+    "previous": "lesson17.json",
+    "nextLesson": "lesson19.json"
 }

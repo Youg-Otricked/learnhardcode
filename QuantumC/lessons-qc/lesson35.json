@@ -1,0 +1,13 @@
+{
+    "title": "Functions [Recursion]",
+    "description": "A function can call itself.\nThis is called recursion. (I just gave 4 undergrads heartattacks)\nFor example:\n\nint countdown(int x) {\n    if (x == 0) {\n        return 0;\n    }\n    IO::qout(\"%i\", x);\n    return countdown(x - 1);\n}\n\nEvery recursive function needs a condition that eventually stops\nthe recursion. Otherwise the function will keep calling itself.\n\nTODO: Write a recursive function called `factorial` which takes\nan integer x and returns x! (the factorial of n = n * (n - 1) * (n - 2).. until n - num is 0).\nFor example:\n\nfactorial(1) = 1\nfactorial(2) = 2\nfactorial(3) = 6\nfactorial(4) = 24\n\nThe factorial of 0 is 1.\nUse recursion rather than a loop.",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\n// Don't touch below this line.\nint main() {\n    IO::qout(\"%i, %i, %i\", factorial(3), factorial(5), factorial(0));\n    return 0;\n}\n",
+    "expectedOutput": "6, 120, 1",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson35.json",
+    "previous": "lesson34.json",
+    "nextLesson": "lesson36.json"
+}

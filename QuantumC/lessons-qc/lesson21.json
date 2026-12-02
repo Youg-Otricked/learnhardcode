@@ -1,0 +1,13 @@
+{
+    "title": "If [Quiz]",
+    "description": "BONUS!\nIf a if statement is only one line long you can omit the braces\n\nif (i == 0) IO::qout(\"i is 0\");\n\nQuiz!\nThis tests: boolean logic, if/else, comparison \nYou have three numbers.\nTODO: Print:\n\"all positive\" if all three numbers are greater than 0\n\"some positive\" if at least one number is greater than 0\n\"none positive\" if none of them are greater than 0",
+    "starterCode": "namespace Exported {\n    #include <IO, std/io.hqc>\n}\n\nint main() {\n\n    int x = -4;\n    int y = 0;\n    int z = 7;\n    // TODO: write your if/else statement here\n    return 0;\n}\n",
+    "expectedOutput": "some positive",
+    "hint": "",
+    "mode": "editor",
+    "difficulty": "beginner",
+    "xp": "10",
+    "id": "lesson21.json",
+    "previous": "lesson20.json",
+    "nextLesson": "lesson22.json"
+}
