@@ -1,6 +1,6 @@
 const worker = new Worker("../api/endpoint.js");
-const ZigCompiler = new Worker("./assets/zig-xEFKY47a.js");
-const ZigRunner = new Worker("./assets/runner-DTHaRc0a.js")
+const ZigCompiler = new Worker("./assets/zig-BCf_qLnp.js");
+const ZigRunner = new Worker("./assets/runner-DE0yDMKl.js")
 let editor = null;
 let currentLesson = null;
 let lastRunOutput = '';
