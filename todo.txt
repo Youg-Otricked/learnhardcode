@@ -1,2 +1,13 @@
-Finish C++ DSA
-Add many-file-one-thing
+TS: Explain single threaded, non blocking, the event loop, etc.
+C: Printing variables
+CPP DSA: Linked Lists (basics)
+C#: Default Arguments
+Fortran: program
+Go: printing vars
+Haskell: Tuples && Pattern Matching
+Git: Default Branch
+Rust: What goes after functions & &str? references? I refuse to teach smart pointers at least before raw pointers, and i dont like rust in the first place. maybe i delete the course.
+Web: Video tag
+Zig: Types & Variable
+
+Multiple files (up to 5)

@@ -17,10 +17,6 @@ I could not find a SINGLE in browser course for learning C++, and C# that was fr
 
 ## Just open the site at [https://learnhardcode.dpdns.org/](https://learnhardcode.dpdns.org/) If you install the files, run server.py and open localhost:8000/
 
-## Usage(bugs with chrome cache)
-
-If you get errors on correct lessons, open dev tools, and hard refresh(ctrl+shift+r) until hello.js says "hello.js?v=XXX" in the networktab. Also, go to dev tools, and in storage clear cache storage. That will guarantee to fix it.
-
 _**Yet another note: WIP doesn't mean that it's not on the site, it means the editor exists and some lessons exist but it's not 100% so some lessons may be subject to change**_
 
 ## Current Courses
@@ -33,7 +29,6 @@ _**Yet another note: WIP doesn't mean that it's not on the site, it means the ed
 - C++ DSA: WIP
 - C#: WIP
 - QuantumC: Done (89 lessons)
-- Rust: WIP
 - TypeScript: WIP
 - C: WIP
 - Go: WIP
@@ -52,7 +47,7 @@ _**Yet another note: WIP doesn't mean that it's not on the site, it means the ed
 ## Like this project?
 
 - ⭐ Star the repo if it helped you
-- Share it with a friend learning C++, C#, or Rust
+- Share it with a friend learning C++, C, Zig, or ASM
 
 ## Contributing
 
