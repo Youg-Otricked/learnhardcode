@@ -6,8 +6,7 @@ Fortran: program
 Go: printing vars
 Haskell: Tuples && Pattern Matching
 Git: Default Branch
-Rust: What goes after functions & &str? references? I refuse to teach smart pointers at least before raw pointers, and i dont like rust in the first place. maybe i delete the course.
 Web: Video tag
 Zig: Types & Variable
-
-Multiple files (up to 5)
+Multiple files (full tree)
+Memory Managment(indepth) for C, CPP, C^4
